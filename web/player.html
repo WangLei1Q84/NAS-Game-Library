@@ -1,0 +1,8 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#101115"><title>正在打开游戏 · 游匣</title><link rel="stylesheet" href="/web/library.css"><link rel="stylesheet" href="/web/player.css"></head>
+<body class="player-body">
+  <header class="player-bar"><a href="/" id="back" class="back-link">← <span>游戏库</span></a><div class="player-identity"><strong id="game-title">正在打开游戏</strong><span id="slot-name"></span></div><span id="sync-status" class="sync-status" role="status">正在连接存档服务…</span><div class="player-actions"><button id="help" hidden>操作说明</button><button id="sync" title="将游戏已保存的进度同步到服务器">同步</button><button id="saves">存档</button><button id="fullscreen" aria-label="全屏游戏">⛶</button></div></header>
+  <div id="conflict" class="conflict-banner" role="alert" hidden><span id="conflict-message"></span><button id="fork" class="secondary">本机进度另存一份</button><button id="use-server" class="secondary">载入服务器版本</button><button id="local-export" class="secondary">导出本机备份</button></div>
+  <main id="game-stage" class="game-stage"><div id="player-placeholder" class="player-placeholder"><img id="player-cover" alt=""><h1 id="placeholder-title">准备游戏</h1><p id="player-message">先选择一个独立存档。</p><button id="choose" class="primary" hidden>选择存档</button></div></main>
+  <div id="toast" class="toast" role="status" hidden></div><script type="module" src="/web/player.js"></script>
+</body></html>

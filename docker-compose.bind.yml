@@ -1,0 +1,5 @@
+services:
+  balatro:
+    user: "${PUID:-1000}:${PGID:-1000}"
+    volumes:
+      - "${SAVE_PATH:-./saves}:/data/saves"

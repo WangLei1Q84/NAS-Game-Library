@@ -1,0 +1,10 @@
+[
+  {"id":"balatro","title":"小丑牌","subtitle":"Balatro","genre":"策略卡牌","description":"打出下一手，发现新的可能。","steam":2379780,"engine":"balatro","source":"https://github.com/ns2250225/Balatro","entry":"index.html","saveHint":"牌组、进度与设置自动保存。"},
+  {"id":"cloverpit","title":"四叶草深渊","subtitle":"CloverPit","genre":"肉鸽策略","description":"转动老虎机，在运气与策略之间寻找生路。","steam":3314790,"engine":"unity","repo":"web-ports/clover-pit","entry":"index.html","saveHint":"同步游戏实际写入的进度与设置。"},
+  {"id":"20-minutes","title":"黎明前20分钟","subtitle":"20 Minutes Till Dawn","genre":"生存肉鸽","description":"选择武器与能力，活到黎明到来。","steam":1966900,"engine":"unity","repo":"web-ports/20-minutes","entry":"index.html","saveHint":"同步解锁、升级与设置；战斗中的即时状态以游戏自身支持为准。"},
+  {"id":"buckshot-roulette","title":"恶魔轮盘","subtitle":"Buckshot Roulette","genre":"策略博弈","description":"一张桌子，一把枪，每一步都值得斟酌。","steam":2835570,"engine":"godot","repo":"genizy/web-port","folder":"buckshot-roulette","entry":"index.html","saveHint":"同步游戏用户目录中的进度与设置。"},
+  {"id":"pvz","title":"植物大战僵尸","subtitle":"Plants vs. Zombies","genre":"塔防","description":"种下你的防线，守住这片小院。","steam":3590,"engine":"emscripten","repo":"web-ports/pvz","entry":"index.html","saveHint":"同步玩家资料、关卡进度与游戏存档。"},
+  {"id":"hollow-knight","title":"空洞骑士","subtitle":"Hollow Knight","genre":"动作冒险","description":"深入圣巢，探索被遗忘的地下王国。","steam":367520,"engine":"unity","repo":"web-ports/hollow-knight","entry":"index.html","saveHint":"坐长椅或触发游戏存档后，进度会同步到服务器。"},
+  {"id":"celeste","title":"蔚蓝","subtitle":"Celeste","genre":"平台跳跃","description":"一次次起跳，攀上属于自己的山。","steam":504230,"engine":"fna","repo":"MercuryWorkshop/celeste-wasm","release":true,"entry":"index.html","requiresData":true,"saveHint":"首次需导入自己的原版文件。服务器同步存档，游戏安装资源留在设备上。"},
+  {"id":"terraria","title":"泰拉瑞亚","subtitle":"Terraria","genre":"沙盒冒险","description":"挖掘、建造、战斗，创造你的世界。","steam":105600,"engine":"fna","repo":"MercuryWorkshop/terraria-wasm","release":true,"entry":"index.html","requiresData":true,"saveHint":"首次需导入自己的原版文件。角色与世界在游戏保存后同步。"}
+]

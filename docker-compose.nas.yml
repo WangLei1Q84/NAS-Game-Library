@@ -1,0 +1,23 @@
+services:
+  balatro:
+    image: nas-game-library:2.0.0
+    build:
+      context: .
+      dockerfile: Dockerfile
+    user: "${PUID:-1000}:${PGID:-1000}"
+    ports:
+      - "${WEB_PORT:-8088}:3000"
+    volumes:
+      - "${SAVE_PATH:-./saves}:/data/saves"
+    restart: unless-stopped
+    init: true
+    read_only: true
+    cap_drop:
+      - ALL
+    security_opt:
+      - no-new-privileges:true
+    logging:
+      driver: json-file
+      options:
+        max-size: "10m"
+        max-file: "3"

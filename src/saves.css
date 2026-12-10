@@ -1,0 +1,47 @@
+.nas-launcher, .nas-dialog { font-family: system-ui, -apple-system, "Segoe UI", sans-serif; color: #e2e8f0; font-size: 14px; line-height: 1.5; }
+.nas-launcher { position: fixed; z-index: 15; top: max(8px, env(safe-area-inset-top)); left: max(8px, env(safe-area-inset-left)); display: flex; gap: 9px; align-items: center; min-height: 44px; padding: 0 13px; background: #111827ed; border: 1px solid #61748d; border-radius: 8px; cursor: pointer; }
+.nas-launcher:hover { background: #1f2937; }
+.nas-toolbar-status { color: #b7c8dd; font-size: 12px; padding-left: 2px; }
+.nas-dialog { box-sizing: border-box; width: min(540px, calc(100vw - 24px)); max-height: calc(100dvh - 24px); padding: 24px; background: #0f172a; border: 1px solid #61748d; border-radius: 14px; overflow-y: auto; overscroll-behavior: contain; touch-action: pan-y; color-scheme: dark; user-select: text; -webkit-user-select: text; caret-color: #7dd3fc; }
+.nas-dialog::backdrop { background: #020617b8; }
+.nas-dialog *, .nas-launcher * { box-sizing: border-box; }
+.nas-dialog ::selection { background: #075985; color: #f0f9ff; }
+.nas-dialog h2 { margin: 0; font-size: 21px; line-height: 1.3; }
+.nas-dialog h3 { margin: 0; font-size: 15px; }
+.nas-dialog button { min-height: 44px; padding: 8px 12px; border: 1px solid #61748d; border-radius: 7px; background: #1e293b; color: #e2e8f0; font: inherit; cursor: pointer; transition: background-color 150ms ease-out; }
+.nas-dialog button:hover { background: #334155; }
+.nas-dialog button:disabled { opacity: .5; cursor: wait; }
+.nas-dialog button:focus-visible, .nas-launcher:focus-visible, .nas-dialog input:focus-visible { outline: 2px solid #7dd3fc; outline-offset: 3px; }
+.nas-heading, .nas-list-heading, .nas-footer { display: flex; align-items: center; justify-content: space-between; gap: 16px; }
+.nas-dialog .nas-close, .nas-dialog .nas-subtle { border-color: transparent; background: transparent; color: #b7c8dd; }
+.nas-dialog .nas-close:hover, .nas-dialog .nas-subtle:hover { color: #f0f9ff; background: #1e293b; }
+.nas-description { color: #b7c8dd; margin: 12px 0 6px; }
+.nas-current { margin: 0 0 16px; color: #7dd3fc; overflow-wrap: anywhere; }
+.nas-error { background: #42232d; border: 1px solid #bd6b83; color: #ffe0e8; padding: 10px 12px; border-radius: 7px; margin: 0 0 16px; }
+.nas-list-heading { margin: 12px 0 4px; }
+.nas-list { list-style: none; padding: 0; margin: 0; max-height: min(30dvh, 280px); overflow: auto; overscroll-behavior: contain; }
+.nas-slot { display: flex; gap: 10px; align-items: center; padding: 12px 0; border-bottom: 1px solid #334155; }
+.nas-slot-info { flex: 1; min-width: 0; }
+.nas-slot-info strong { display: block; font-size: 14px; font-weight: 600; overflow-wrap: anywhere; }
+.nas-slot-info span { display: block; margin-top: 3px; color: #b7c8dd; font-size: 12px; font-variant-numeric: tabular-nums; }
+.nas-slot.is-current strong { color: #7dd3fc; }
+.nas-slot-actions, .nas-create-actions { display: flex; gap: 6px; flex-wrap: wrap; }
+.nas-empty { margin: 12px 0 20px; color: #b7c8dd; }
+.nas-create { margin-top: 24px; }
+.nas-create label { display: block; margin-bottom: 8px; font-weight: 600; }
+.nas-create input { display: block; width: 100%; min-height: 44px; border: 1px solid #61748d; border-radius: 7px; background: #020617; color: #f1f5f9; font: inherit; padding: 9px 12px; }
+.nas-create input::placeholder { color: #9bacc3; }
+.nas-create-actions { margin-top: 12px; gap: 10px; }
+.nas-dialog .nas-primary { color: #082f49; border-color: #38bdf8; background: #38bdf8; font-weight: 600; }
+.nas-dialog .nas-primary:hover { background: #7dd3fc; }
+.nas-footer { margin-top: 24px; padding-top: 16px; border-top: 1px solid #334155; }
+.nas-footer span { color: #b7c8dd; font-size: 12px; }
+@media (max-width: 420px) {
+  .nas-dialog { padding: 18px; }
+  .nas-slot { flex-wrap: wrap; }
+  .nas-slot-info { flex-basis: 100%; }
+  .nas-slot-actions { width: 100%; }
+  .nas-create-actions { flex-direction: column; }
+  .nas-create-actions button { width: 100%; }
+}
+@media (prefers-reduced-motion: reduce) { .nas-dialog button { transition: none; } }

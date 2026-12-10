@@ -1,0 +1,3463 @@
+{
+  "schema": 1,
+  "release": "v2.0.0",
+  "packages": [
+    {
+      "name": "game-runtime.tar.gz",
+      "size": 1271367796,
+      "sha256": "0cdd668a15681dde3365f1e05781b4a63f2f609c3c09908801cd52ea3b3bb81f",
+      "extract": true,
+      "files": [
+        {
+          "path": "assets/data/data.js",
+          "size": 602500,
+          "sha256": "e152abca582ef206b0d0e76e3b75cece3bcfe5cb2625732cea66a7f2add599b2"
+        },
+        {
+          "path": "assets/data/game_object.json",
+          "size": 9083,
+          "sha256": "e131fe04cc6e738e7a04a780b61f901c9ac7da1100cbe5db60ceba86122144f2"
+        },
+        {
+          "path": "assets/data/loc_de.json",
+          "size": 84988,
+          "sha256": "466e00d3f52b739a6a52a2f4543d42c7889305bfad92bd928b52caae357f1005"
+        },
+        {
+          "path": "assets/data/loc_en.json",
+          "size": 77076,
+          "sha256": "3034cf62c9c16132689ad4313f4644f7fb5b8c6fca334c27abffbc3322869f2c"
+        },
+        {
+          "path": "assets/data/loc_es.json",
+          "size": 84061,
+          "sha256": "e0c040f4bc910fe4abbd60d6302ba6ff801fc2281c7b3731d13eaba2537283a0"
+        },
+        {
+          "path": "assets/data/loc_fr.json",
+          "size": 87941,
+          "sha256": "108ffd3c8345d4a5e495aebda9e1663ea67a4707fcb3248f81fffbe2acac0d10"
+        },
+        {
+          "path": "assets/data/loc_ja.json",
+          "size": 98704,
+          "sha256": "c867dd5f422fb9d330b4a6c0773113a1bc35602e8262ea58ff5f1f618498c50d"
+        },
+        {
+          "path": "assets/data/loc_zh-CN.json",
+          "size": 78050,
+          "sha256": "164ebe8c7e3ff001b9bf9374be692900fd2ea1771f5f5fe167de98e1a63a4f32"
+        },
+        {
+          "path": "assets/data/P_BLINDS.json",
+          "size": 6330,
+          "sha256": "315d8ff0751f46efeac008f5b022a8ce2e59d7346d9313143735916a50f89e5e"
+        },
+        {
+          "path": "assets/data/P_CARDS.json",
+          "size": 4980,
+          "sha256": "ab0e7a19762245f1db36ad3d7030c83502b386d50ec62186db587b12368c8609"
+        },
+        {
+          "path": "assets/data/P_CENTERS.json",
+          "size": 80511,
+          "sha256": "7a5fb2416f340a233a8482e1f50bde284221b107c4d1e5b7092eac02decdf2bd"
+        },
+        {
+          "path": "assets/data/P_SEALS.json",
+          "size": 243,
+          "sha256": "5a8a516c931ae7dfe6a623b4d3fc88f6e649412d253a6b7ee334ab9de4da2940"
+        },
+        {
+          "path": "assets/data/P_STAKES.json",
+          "size": 1061,
+          "sha256": "119a1302e465a1c87153e4972c1ffd04cfba95866fbcc289b4d4d6fab38d7908"
+        },
+        {
+          "path": "assets/data/P_TAGS.json",
+          "size": 4257,
+          "sha256": "2ae3a1bd92195f6ed3ac5ba76c2f1265d4c7055271baf8905bbab6580242955f"
+        },
+        {
+          "path": "assets/fonts/cjk_fonts.js",
+          "size": 1247578,
+          "sha256": "ab5bbc5417176ab0b551751f08e84e8cab1ad394638905b90d75f1122d0a3fad"
+        },
+        {
+          "path": "assets/fonts/font_data.js",
+          "size": 46802,
+          "sha256": "9190712d1c52c40c178a1805088bea7c9e9d357de7e7742d08493b7d72f9f9d1"
+        },
+        {
+          "path": "assets/fonts/m6x11plus.ttf",
+          "size": 35065,
+          "sha256": "2e4bdf8191d37ce626ef18287b541e982292b2377fff56e40f3a729992127728"
+        },
+        {
+          "path": "assets/fonts/NotoSansCJK-LICENSE.txt",
+          "size": 4301,
+          "sha256": "6a73f9541c2de74158c0e7cf6b0a58ef774f5a780bf191f2d7ec9cc53efe2bf2"
+        },
+        {
+          "path": "assets/fonts/NotoSansCJKsc-Regular.otf",
+          "size": 16437364,
+          "sha256": "2c76254f6fc379fddfce0a7e84fb5385bb135d3e399294f6eeb6680d0365b74b"
+        },
+        {
+          "path": "assets/images/8BitDeck.png",
+          "size": 64398,
+          "sha256": "fce4060f9c386dae58f9eca841c895eb0f566daebad11831c0c02de3ca27648f"
+        },
+        {
+          "path": "assets/images/8BitDeck_opt2.png",
+          "size": 80570,
+          "sha256": "e554adc8536e53508958e0d148ac08e97608c48b4f6972847d9ba1efc9fa496f"
+        },
+        {
+          "path": "assets/images/balatro.png",
+          "size": 35334,
+          "sha256": "626440d7be6f952b0577589b72e1d61b67e717b6aa9f936d44792d76c1622014"
+        },
+        {
+          "path": "assets/images/balatro_alt.png",
+          "size": 27068,
+          "sha256": "1b6bfb7f3bdfddff12d36cfbc9c180a9804f101438c48d12853d036b9491172d"
+        },
+        {
+          "path": "assets/images/BlindChips.png",
+          "size": 134506,
+          "sha256": "9a792674c98501c4fdfe8292f911c5e04f4972f39ef4a73161b577ae3a6be74c"
+        },
+        {
+          "path": "assets/images/boosters.png",
+          "size": 211663,
+          "sha256": "d68e8c3b01b567ac13066a26d95d33fa94120809dd3ba912604d122ab5ec1e63"
+        },
+        {
+          "path": "assets/images/chips.png",
+          "size": 9882,
+          "sha256": "f9f5e3d3c66aec4285c9b65eac5a9ec5be2e1a49c5b8141c0f69267b15137d0e"
+        },
+        {
+          "path": "assets/images/collab_AC_1.png",
+          "size": 9905,
+          "sha256": "1fb8a94825dbb5931cea87f04790f088883f770949b78911ccbfbc6056038a73"
+        },
+        {
+          "path": "assets/images/collab_AC_2.png",
+          "size": 9868,
+          "sha256": "2b86fd1260dfd20290828d40aba4e033c577eaa969efb4acc67a6cb8cb86bbee"
+        },
+        {
+          "path": "assets/images/collab_AU_1.png",
+          "size": 7974,
+          "sha256": "bc1ea4bbd48aabb07c293dcae8e333ac3009b818d4a23d7be25c29d661c63744"
+        },
+        {
+          "path": "assets/images/collab_AU_2.png",
+          "size": 10295,
+          "sha256": "3b7bad42e31a8aff7edd42b0ed526e9a198d40aa17450922bcd70f0274a76e31"
+        },
+        {
+          "path": "assets/images/collab_BUG_1.png",
+          "size": 13398,
+          "sha256": "75c2a54092eaa6b13c556066383e3d730b5d89cd7fc1e57ffdcb213c84107964"
+        },
+        {
+          "path": "assets/images/collab_BUG_2.png",
+          "size": 14730,
+          "sha256": "2c2ccc18c3faa3b1912c9f60f44534cc72ee988bbbb064c76637ad4e1aa719eb"
+        },
+        {
+          "path": "assets/images/collab_C7_1.png",
+          "size": 11720,
+          "sha256": "b3b3306b32ba7b9954959c14adf9ed96115fdc4ea48d096816e0937ea071a7d8"
+        },
+        {
+          "path": "assets/images/collab_C7_2.png",
+          "size": 11732,
+          "sha256": "bd5eea45dc6adc9569259f7566d434173d24bc784f67e88cd059a49dc6857481"
+        },
+        {
+          "path": "assets/images/collab_CL_1.png",
+          "size": 10493,
+          "sha256": "85629e438d5a4f14233cd2b616a56cbac159e25b86c606d91ff99063b9477e5f"
+        },
+        {
+          "path": "assets/images/collab_CL_2.png",
+          "size": 9766,
+          "sha256": "eeca01e67beef60cbfdd52f71b2c49f127e3af4555d27b6e54d26ecd167a19a0"
+        },
+        {
+          "path": "assets/images/collab_CR_1.png",
+          "size": 9851,
+          "sha256": "de22bcbb65be01a7d1be5f8cf4cb8a1edc530d9be416b0afe1ec8d90c99e3faf"
+        },
+        {
+          "path": "assets/images/collab_CR_2.png",
+          "size": 10740,
+          "sha256": "ff99f410282dc2b816047ea3f7cd55206ed8ffef12193b4c50bb1f88822b6d57"
+        },
+        {
+          "path": "assets/images/collab_CYP_1.png",
+          "size": 11492,
+          "sha256": "4db9c03ce8e0fd1c3a05846cc73dad5a912df25b2ddf8d2ec6bac2bfc6777709"
+        },
+        {
+          "path": "assets/images/collab_CYP_2.png",
+          "size": 11566,
+          "sha256": "0bcad41b47f8b64eec90d474e1a90fba759dfb80c9a457295929340ae42fe3ff"
+        },
+        {
+          "path": "assets/images/collab_D2_1.png",
+          "size": 10506,
+          "sha256": "1ae5c4d0ba1dc3fa9a87615dda137235f6235a066982870292379bdfa4a020dd"
+        },
+        {
+          "path": "assets/images/collab_D2_2.png",
+          "size": 10569,
+          "sha256": "117cf554132503f280526ad6338e16cb62a8c7a8f39ac6ff67f9b59dbad2373d"
+        },
+        {
+          "path": "assets/images/collab_DBD_1.png",
+          "size": 10178,
+          "sha256": "4ffe78969defe023a98b52253fe408a237bc0bb255e65fe334eb8edc482b849f"
+        },
+        {
+          "path": "assets/images/collab_DBD_2.png",
+          "size": 10744,
+          "sha256": "dd4ef42579544d2fde335c00c33b3d87425ce71b3057f519c59fc9bc56c3e1b5"
+        },
+        {
+          "path": "assets/images/collab_DS_1.png",
+          "size": 9624,
+          "sha256": "96bdd6ba1866aaceb402dbcedc0430a056ac9362fbd2d014d44841447574abd8"
+        },
+        {
+          "path": "assets/images/collab_DS_2.png",
+          "size": 9585,
+          "sha256": "5c61eca3442f9cbfef55f2fdf67bee8707797d566e68d38eb849a115e7687123"
+        },
+        {
+          "path": "assets/images/collab_DTD_1.png",
+          "size": 9566,
+          "sha256": "47808ebb4c862faa429e0e50ea5298fab18b7d6b4cf97fadc2435c7ef12345ee"
+        },
+        {
+          "path": "assets/images/collab_DTD_2.png",
+          "size": 7417,
+          "sha256": "1705daf2ee4901d6be10c4eb79904fdd09661ce30f73108ad83498f07da9915a"
+        },
+        {
+          "path": "assets/images/collab_EG_1.png",
+          "size": 5841,
+          "sha256": "11726976962ce5f6cffa30fe16effb490de0ee6637b39bc54a9bb54749cf6f44"
+        },
+        {
+          "path": "assets/images/collab_EG_2.png",
+          "size": 6398,
+          "sha256": "3abcb426d31e2f6564632fde425b9b8356f1a7cfb1a3da69f53b994503412b59"
+        },
+        {
+          "path": "assets/images/collab_FO_1.png",
+          "size": 10922,
+          "sha256": "7d31dbf0071cb4801aa40db995abb0aba9ee192e198d4839e22e19c1dfb87013"
+        },
+        {
+          "path": "assets/images/collab_FO_2.png",
+          "size": 11281,
+          "sha256": "f82af1f86ac95ddb302f6624b24f91cc7362b6ef38def54c2bec47a49d2e6566"
+        },
+        {
+          "path": "assets/images/collab_PC_1.png",
+          "size": 9087,
+          "sha256": "9d7765a410da7a6a8478ce2339cffdd1b407a070923c12058364b66c7e06000d"
+        },
+        {
+          "path": "assets/images/collab_PC_2.png",
+          "size": 9035,
+          "sha256": "3f52b3a80ebbd97a44b9e3b1dfc46352c3f8fdbf941ffa701792a2b4f127c297"
+        },
+        {
+          "path": "assets/images/collab_R_1.png",
+          "size": 13814,
+          "sha256": "39b2b10d2db372a1ca3a3d1e10bb844b547fddd1b7a7fb0ad9fd618ce3169293"
+        },
+        {
+          "path": "assets/images/collab_R_2.png",
+          "size": 15058,
+          "sha256": "68f59710b96ae9e1bc817f7f3d1d6dba28d6472ad777b2da68a52fd5a0ba3612"
+        },
+        {
+          "path": "assets/images/collab_SK_1.png",
+          "size": 13724,
+          "sha256": "e6c29888bb73d113bd8b151ea021f7ccfc81c0b05bd0490d8b8ecb4d4feeced2"
+        },
+        {
+          "path": "assets/images/collab_SK_2.png",
+          "size": 13389,
+          "sha256": "6c56b4e1a76346c03a65c4ccb45328644465f03e3962bcf78f46670f61ffec19"
+        },
+        {
+          "path": "assets/images/collab_STP_1.png",
+          "size": 10042,
+          "sha256": "82e667f16b52b6c239968d29e6647f6839d4851e1d2cac0a8ff433fb4d5a2d75"
+        },
+        {
+          "path": "assets/images/collab_STP_2.png",
+          "size": 9998,
+          "sha256": "5c3a9e00e481ca2c1e997d26334753ffcb96b565a509dc5b23280f7c5240d03e"
+        },
+        {
+          "path": "assets/images/collab_STS_1.png",
+          "size": 11059,
+          "sha256": "8f95030914bef49e4a638707cc471354ff8b6adc03a23d6aeee9fa4bd87283d5"
+        },
+        {
+          "path": "assets/images/collab_STS_2.png",
+          "size": 12154,
+          "sha256": "cb85ef8eadf72e7bdda58e41d38d614d0edd0debf13df7a4817a21cff6f95e21"
+        },
+        {
+          "path": "assets/images/collab_SV_1.png",
+          "size": 11613,
+          "sha256": "d79461cee68796ad646af8c0b8db2d5165c46553f7ef9bb19c80fff6c693377f"
+        },
+        {
+          "path": "assets/images/collab_SV_2.png",
+          "size": 12597,
+          "sha256": "dd75d6ca0d1658f11cb11db1c84b551cd06bedb3f3ca2be925b914581777dbd3"
+        },
+        {
+          "path": "assets/images/collab_TBoI_1.png",
+          "size": 10724,
+          "sha256": "f9fbb7437525cc1e762f05e9890748551ae48fff0fd92cf64efef0bf25fcf536"
+        },
+        {
+          "path": "assets/images/collab_TBoI_2.png",
+          "size": 10723,
+          "sha256": "9a9f579db3f30094280c4c09c5753154e38525285cfe2bc62514085e94d19fa9"
+        },
+        {
+          "path": "assets/images/collab_TW_1.png",
+          "size": 11227,
+          "sha256": "e4e3ed82dfd345cc2a33350f0c9d05cf56bf08058fbf5117cb9f36940ecb3a5e"
+        },
+        {
+          "path": "assets/images/collab_TW_2.png",
+          "size": 10926,
+          "sha256": "db74d2d052b7a2891f843903df95172881263c42bb6a32ce1fb4a32e98a885ff"
+        },
+        {
+          "path": "assets/images/collab_VS_1.png",
+          "size": 7419,
+          "sha256": "c19d9557def63448d502e44cd67097b9589f5efe9b4d4b7cc89cdee758d9c058"
+        },
+        {
+          "path": "assets/images/collab_VS_2.png",
+          "size": 9266,
+          "sha256": "532afc0aef9bebef45050642ed8a77e4ca5e47cae00e7b91c2de9c79c83cb1a9"
+        },
+        {
+          "path": "assets/images/collab_WF_1.png",
+          "size": 11283,
+          "sha256": "8d4646397a3ca988679f403e690828d4dd350c26189f1cdd9d2990dc9d1a2df7"
+        },
+        {
+          "path": "assets/images/collab_WF_2.png",
+          "size": 12762,
+          "sha256": "c82429b538240f6274eaa0e1b17e6bd569b6c0519d693c0fe90bf1ce7ef62c32"
+        },
+        {
+          "path": "assets/images/collab_XR_1.png",
+          "size": 14229,
+          "sha256": "3e15adb9f1e5b5c3412cb3d0e2e7a7aa26f39439dfde9b4a01389378c47fda8f"
+        },
+        {
+          "path": "assets/images/collab_XR_2.png",
+          "size": 12892,
+          "sha256": "03f1f75b216b70fa635e91b049956d14d2a7423add8b28f6bcb7a1e68f382adf"
+        },
+        {
+          "path": "assets/images/Enhancers.png",
+          "size": 93885,
+          "sha256": "24934b84e0f9c8aaf206c56885e8f4b254cab3248654deb250e6975bc51a26b6"
+        },
+        {
+          "path": "assets/images/gamepad_ui.png",
+          "size": 24865,
+          "sha256": "0bed5ce630dcf442faeafb7588203ab763580f495af93d0e5e1d2815fc8231d7"
+        },
+        {
+          "path": "assets/images/icons.png",
+          "size": 11570,
+          "sha256": "c168088b9188f6f0340dbf58b4d5de0d2d8b56ca1d5150ac536bd872770da452"
+        },
+        {
+          "path": "assets/images/Jokers.png",
+          "size": 612524,
+          "sha256": "17930fef361f9ffa72d882cab62ba85b1f90b83c83b899a17ad7c170b8e95648"
+        },
+        {
+          "path": "assets/images/localthunk-logo.png",
+          "size": 9627,
+          "sha256": "8326555f6e1a6d5f5b6b8eb4e2af7f95feaa77f1c8193c1670c5f6c24d8b42c1"
+        },
+        {
+          "path": "assets/images/playstack-logo.png",
+          "size": 72726,
+          "sha256": "a4c5863db3ff925bf7c706fa18ab7d230788bc40c17d449e7c458b6186e7809e"
+        },
+        {
+          "path": "assets/images/ShopSignAnimation.png",
+          "size": 15655,
+          "sha256": "114782287a42f37d0481bab84c30e5f32011d8e873edde863b40e0524dfa67b0"
+        },
+        {
+          "path": "assets/images/stickers.png",
+          "size": 6738,
+          "sha256": "3430964397aafbd3aa203af87e25176bc9aca032e4cf85a3eae30a5c7962acc1"
+        },
+        {
+          "path": "assets/images/tags.png",
+          "size": 10851,
+          "sha256": "9f770f09a147ad103931a24ba83ff227f05a470e837782cbf594da855345a87e"
+        },
+        {
+          "path": "assets/images/Tarots.png",
+          "size": 119662,
+          "sha256": "83de7eb06d21a9c87096c3bfc611222933fc3834524703718fd64e3d4486f282"
+        },
+        {
+          "path": "assets/images/ui_assets.png",
+          "size": 1757,
+          "sha256": "1f194bc79913ae85fe6b11933d855249e25e6f43035ea0d47774f4ce80194053"
+        },
+        {
+          "path": "assets/images/ui_assets_opt2.png",
+          "size": 1754,
+          "sha256": "e29bc064bbe19168109e087cab019cb84c03f54ccdd9d0a90babed2f99ea22a7"
+        },
+        {
+          "path": "assets/images/Vouchers.png",
+          "size": 84601,
+          "sha256": "bb9c4a21bb8b5b19c12c36ffb0da3848c0d0a52d0b68adbdf639e763569d30a8"
+        },
+        {
+          "path": "assets/images_data.js",
+          "size": 2868097,
+          "sha256": "15f170b283fe3584e7064ab872999a1a9cf4ca1a194f0a1bec4cfbd3512cedd9"
+        },
+        {
+          "path": "assets/lua_bundle.js",
+          "size": 4135755,
+          "sha256": "313facd6900f711ac3699fff7c0f6ff9867dd8e678c248f9a4209b79fd745e5e"
+        },
+        {
+          "path": "assets/shaders.js",
+          "size": 76864,
+          "sha256": "ea6a904e014f8cf0c811d59b20ec32828ab97a8fa0b1ab1d89423a34871e246a"
+        },
+        {
+          "path": "assets/sounds/ambientFire1.ogg",
+          "size": 478331,
+          "sha256": "723486fdcf6cefb522d96886afac8a4aa51c6121749ec490a8366f0efef990e1"
+        },
+        {
+          "path": "assets/sounds/ambientFire2.ogg",
+          "size": 508497,
+          "sha256": "2f18873287e7fe2cf437883728b6b5232fd6cf75025281224e4f51b9327fc519"
+        },
+        {
+          "path": "assets/sounds/ambientFire3.ogg",
+          "size": 503557,
+          "sha256": "35f05a351ed060bf26fba3dfc1d8b29d51ead20be992cd18c4e78c2a912daf69"
+        },
+        {
+          "path": "assets/sounds/ambientOrgan1.ogg",
+          "size": 380953,
+          "sha256": "45de2c9012e75b0f1ba074cf1394430fcbc4ba3d3340707c2689d0be4f1aa3a8"
+        },
+        {
+          "path": "assets/sounds/button.ogg",
+          "size": 8133,
+          "sha256": "dfbad0ca8ef2e3643a9a4a44a1adda0ee1831891b54c0cc9721c97e6bf04b838"
+        },
+        {
+          "path": "assets/sounds/cancel.ogg",
+          "size": 10080,
+          "sha256": "7af5148a45c875ebbc6457094c3d27885cd40d15f4f5bd8a379446be194c3af3"
+        },
+        {
+          "path": "assets/sounds/card1.ogg",
+          "size": 13938,
+          "sha256": "0f7b6614c4d9f494b9470b02bbc0225ea6b35cd552a31c63d88a3d8da8817bd0"
+        },
+        {
+          "path": "assets/sounds/card3.ogg",
+          "size": 11872,
+          "sha256": "cc2a08ae46b14a09ed38c22ffffa594edb4a77c5cc29ebf23a176e319fef7fe0"
+        },
+        {
+          "path": "assets/sounds/cardFan2.ogg",
+          "size": 16469,
+          "sha256": "b20aca51cadcbf9a666ce0d55bd5a6a076de5cd27c3ffc5a13149a29703a27cb"
+        },
+        {
+          "path": "assets/sounds/cardSlide1.ogg",
+          "size": 10928,
+          "sha256": "3a0051435736515804691302fc9fde4ad9f1b9446f5be016eb831e6104bf1c52"
+        },
+        {
+          "path": "assets/sounds/cardSlide2.ogg",
+          "size": 9883,
+          "sha256": "1c001b1771b34163d86fc77c134a7a6ab256d62450e410f6fe459f7fd68ca9e2"
+        },
+        {
+          "path": "assets/sounds/chips1.ogg",
+          "size": 8984,
+          "sha256": "76a2b75f4a4913850e3bbf8f399c5dbd4460463568c091387be73c45ec13c76b"
+        },
+        {
+          "path": "assets/sounds/chips2.ogg",
+          "size": 12117,
+          "sha256": "7a4d25fbb3a247ad42caa35a8e2be4cbadd3a41dc20850e38c76509464426a0b"
+        },
+        {
+          "path": "assets/sounds/coin1.ogg",
+          "size": 11309,
+          "sha256": "0d31828d897da9b0e497da34817def0164f515b2047da7f906e449268946273a"
+        },
+        {
+          "path": "assets/sounds/coin2.ogg",
+          "size": 9726,
+          "sha256": "b14b3d5caf2e6354b7d82d984b5f0ecab1fe8c3f32dbd941bf88cf7030ca3a80"
+        },
+        {
+          "path": "assets/sounds/coin3.ogg",
+          "size": 11663,
+          "sha256": "f1aaf97a9bae00feeb84bc32b03e16f8d945149089ce4b8332acda14f2342002"
+        },
+        {
+          "path": "assets/sounds/coin4.ogg",
+          "size": 10525,
+          "sha256": "1a9f0742aa26592aec2b06300c3b4d4152557feba7cb5bf845e3e4f35d82e68c"
+        },
+        {
+          "path": "assets/sounds/coin5.ogg",
+          "size": 13102,
+          "sha256": "45175ad8d483971a58d7ba708fc36bf1351d900bc797b4571eb7eefc0c606e48"
+        },
+        {
+          "path": "assets/sounds/coin6.ogg",
+          "size": 18051,
+          "sha256": "1d687ef3cea7fd64df7afcb2216ace75997c2624abbcf6c191278ff853857ab4"
+        },
+        {
+          "path": "assets/sounds/coin7.ogg",
+          "size": 11315,
+          "sha256": "ff1e5fe8cad32ae3ca14840cf7cad1ecc040e1cfd1ec2bb199033ce51c0b9fa3"
+        },
+        {
+          "path": "assets/sounds/crumple1.ogg",
+          "size": 14184,
+          "sha256": "4d501d847e83178521c649e6c35d9fa79c3c52f0e0c8511527cb226e1abf440a"
+        },
+        {
+          "path": "assets/sounds/crumple2.ogg",
+          "size": 14336,
+          "sha256": "f72c12b4bdf893c7e0e53ca3fe3a3a43af300ff90813d40b75dabf16d374e8ff"
+        },
+        {
+          "path": "assets/sounds/crumple3.ogg",
+          "size": 13284,
+          "sha256": "5834244ac3ef18025dbfc6dd374b17b4e3fe25a9f42ee64885653bdea119fa00"
+        },
+        {
+          "path": "assets/sounds/crumple4.ogg",
+          "size": 13132,
+          "sha256": "1f83b9c13cf24a43f4b344874204422ebbac6f0c0667cbb07ae68b63a09e7b45"
+        },
+        {
+          "path": "assets/sounds/crumple5.ogg",
+          "size": 13806,
+          "sha256": "5e257b11005873124a04fb07854a9c87198ba2ece2b4e14ab1856318137ecdf3"
+        },
+        {
+          "path": "assets/sounds/crumpleLong1.ogg",
+          "size": 51138,
+          "sha256": "9a6a07dbfce726b567cf7bf14bcb5f8e62bb7e0b834413014e70be6bb9cd9243"
+        },
+        {
+          "path": "assets/sounds/crumpleLong2.ogg",
+          "size": 54742,
+          "sha256": "712edab9415f8ad2d017a8a738fc0e40099dfad97af9ac3199b768c2a757f3f7"
+        },
+        {
+          "path": "assets/sounds/explosion1.ogg",
+          "size": 48426,
+          "sha256": "086c8d184aaaa3b0571176fe0e6be39687395fd397a1b8092f4403463815f843"
+        },
+        {
+          "path": "assets/sounds/explosion_buildup1.ogg",
+          "size": 31851,
+          "sha256": "e01e4f55291ece511ae6d6885060de0781f3541a57571228848a83f3c97d685e"
+        },
+        {
+          "path": "assets/sounds/explosion_release1.ogg",
+          "size": 31998,
+          "sha256": "722f8b3a37bd2fcd788aa23d290106af76cbac356d79b782b28360fb0746ea14"
+        },
+        {
+          "path": "assets/sounds/foil1.ogg",
+          "size": 8766,
+          "sha256": "68975987595ef3e91cc0ca5e2cc42925ae4700d0de1f20fde6c6739cf8cdbd6a"
+        },
+        {
+          "path": "assets/sounds/foil2.ogg",
+          "size": 9542,
+          "sha256": "1764b004a706ead10c0950b09015e431ec2506a493ad150cdba918bee175d170"
+        },
+        {
+          "path": "assets/sounds/generic1.ogg",
+          "size": 7135,
+          "sha256": "df6aff5bf2b6a353430c5452ee854d8182f1c866b8eb2a4109047a4fb034b021"
+        },
+        {
+          "path": "assets/sounds/glass1.ogg",
+          "size": 16954,
+          "sha256": "c61519bd9f0876c90662fe0c54020a7f254da56a2528aca7ce63bc7c3d861d79"
+        },
+        {
+          "path": "assets/sounds/glass2.ogg",
+          "size": 16797,
+          "sha256": "903d87742f8c7d19679c4311befc27f3b88a94ad4ff65b2ffcc3c7a70e202f48"
+        },
+        {
+          "path": "assets/sounds/glass3.ogg",
+          "size": 16572,
+          "sha256": "0b391c0b8a81350f59d723c50d403eef09f0d5b358dc1e9528309f02d06cdba5"
+        },
+        {
+          "path": "assets/sounds/glass4.ogg",
+          "size": 17504,
+          "sha256": "1eb3dd97299a2b618405fde41d2b3d6a06a109afa066ce7dd746d624b3a8c235"
+        },
+        {
+          "path": "assets/sounds/glass5.ogg",
+          "size": 17135,
+          "sha256": "f9bd83c6e651546de31f7e8e2f0f18992ea5cc8efae3b6dd8158452ffbb061c2"
+        },
+        {
+          "path": "assets/sounds/glass6.ogg",
+          "size": 18045,
+          "sha256": "6ab4bebf27bb6a486b7893d4079b6f4248ed01272d13a366705739072e312153"
+        },
+        {
+          "path": "assets/sounds/gold_seal.ogg",
+          "size": 13284,
+          "sha256": "fa826f029597d73e63ad277374bf831cda50e547fe36409096552e87286121d8"
+        },
+        {
+          "path": "assets/sounds/gong.ogg",
+          "size": 18145,
+          "sha256": "4c203be0a791c8df9318455dbdcf590d7f9541200c988070617b5623bc7f984c"
+        },
+        {
+          "path": "assets/sounds/highlight1.ogg",
+          "size": 7187,
+          "sha256": "5a48d31d0cb6ab9228d5ee4ac3e166f24c41a9230f37e5f65da771528320af33"
+        },
+        {
+          "path": "assets/sounds/highlight2.ogg",
+          "size": 13384,
+          "sha256": "a2bbd976cd7fe3c1ec009c734805f5b700a1339577060ecdfd7c31deafc3b584"
+        },
+        {
+          "path": "assets/sounds/holo1.ogg",
+          "size": 12555,
+          "sha256": "d4ecc0e114b002099b7c219fe48239e64e97ee2cff426308590a6d3b17f71b9e"
+        },
+        {
+          "path": "assets/sounds/introPad1.ogg",
+          "size": 334018,
+          "sha256": "49f07607638cf30875d0a21a23f3eca0cb8d054ffb29243a6b388226207fbc32"
+        },
+        {
+          "path": "assets/sounds/magic_crumple.ogg",
+          "size": 86129,
+          "sha256": "8396f0d850fda4d2630c4260eb29213691ee1bd8a5ffc1e9bbf775ccb814d139"
+        },
+        {
+          "path": "assets/sounds/magic_crumple2.ogg",
+          "size": 35330,
+          "sha256": "e2409935c81918d2bbc183233d45ce7f1d27d465a96a03e228736d34a2fc0052"
+        },
+        {
+          "path": "assets/sounds/magic_crumple3.ogg",
+          "size": 24430,
+          "sha256": "089315c4b47c93810396513ed9366422dbfdaaefd387870f972549e20c47908c"
+        },
+        {
+          "path": "assets/sounds/manifest.json",
+          "size": 1114,
+          "sha256": "b07f87f055a1da101036d9050727e39a2f07988bb1a91a9f981be8df97772438"
+        },
+        {
+          "path": "assets/sounds/multhit1.ogg",
+          "size": 12082,
+          "sha256": "21a92a680cd9f6e6e64f0c492bfb4887e922087223a7e9f8fe477129b32a0aba"
+        },
+        {
+          "path": "assets/sounds/multhit2.ogg",
+          "size": 14952,
+          "sha256": "c9da345bb8622471a8b9df0604fc57fc2a564e0afd9145b2f21751bfa5363ee8"
+        },
+        {
+          "path": "assets/sounds/music1.ogg",
+          "size": 2938742,
+          "sha256": "ab5121aaec6a69867dd3874ab0eb886433929ee9bd73519e000394a26386efdc"
+        },
+        {
+          "path": "assets/sounds/music2.ogg",
+          "size": 2615269,
+          "sha256": "5e7ab8ed4cfd8055c135bf9fa31252a165fffe8e950c171140b467cb3872879f"
+        },
+        {
+          "path": "assets/sounds/music3.ogg",
+          "size": 2511058,
+          "sha256": "001ec909fb3957087521ed69dcbd810ac94a48642d93391a739c35b1145743fc"
+        },
+        {
+          "path": "assets/sounds/music4.ogg",
+          "size": 2808397,
+          "sha256": "1fedd104334bffc190fc960423b2c020bdd68e15609939d47a20d57806fd1728"
+        },
+        {
+          "path": "assets/sounds/music5.ogg",
+          "size": 2845828,
+          "sha256": "9461be797680aeb1d19e1c6e8b01df3336e0d667fb7c6c399f25de072ab5db28"
+        },
+        {
+          "path": "assets/sounds/negative.ogg",
+          "size": 13198,
+          "sha256": "f041ad53dd7213947858672f1f1b0f5f03181ccd25201ce91c906aa734770730"
+        },
+        {
+          "path": "assets/sounds/other1.ogg",
+          "size": 12148,
+          "sha256": "18ede24dacdd40498a6eadf4ac58fa53bd622fffe4f773c556e834afd4d49e34"
+        },
+        {
+          "path": "assets/sounds/paper1.ogg",
+          "size": 5272,
+          "sha256": "ed9c9b83b139dac7766eabcb762ad2fd031e1d60695c6c221ce89c4dfa64861f"
+        },
+        {
+          "path": "assets/sounds/polychrome1.ogg",
+          "size": 30021,
+          "sha256": "e1716d3e879d75ddd9f8abdc5425e97f4540ac25bfc11a5a91578149a69c92da"
+        },
+        {
+          "path": "assets/sounds/slice1.ogg",
+          "size": 8497,
+          "sha256": "6591d662575338d13fb7f35f248a45b5c02b484c21785054068703d04189719f"
+        },
+        {
+          "path": "assets/sounds/splash_buildup.ogg",
+          "size": 339559,
+          "sha256": "f0aa95c0de762a2effe32fe247ae322da30706af817124812ee32cbf411ccac9"
+        },
+        {
+          "path": "assets/sounds/tarot1.ogg",
+          "size": 9121,
+          "sha256": "baf882cf20f098bfaa3d5814b3acef89f04b37c8653348eaad54aadfdd92ee17"
+        },
+        {
+          "path": "assets/sounds/tarot2.ogg",
+          "size": 10822,
+          "sha256": "9eb04ad76ac765cabd51e3b3f2917dc8a4e9a67c0d25980bc58fb20f4d5aa5eb"
+        },
+        {
+          "path": "assets/sounds/timpani.ogg",
+          "size": 14191,
+          "sha256": "6ad6d6050fc36de01c4ba656c5fb903b909a0d694888042354864d49eb5329b8"
+        },
+        {
+          "path": "assets/sounds/voice1.ogg",
+          "size": 7084,
+          "sha256": "40504159c42af2d71b85d0fd818622baac20ce3f9fa311426238b0da8e611d86"
+        },
+        {
+          "path": "assets/sounds/voice10.ogg",
+          "size": 7091,
+          "sha256": "3d6a71bbf6a49e405836a01b6b18c3af05a1055284a1c9afb4d756774c5d4976"
+        },
+        {
+          "path": "assets/sounds/voice11.ogg",
+          "size": 6989,
+          "sha256": "63b20ee7b4f0d4f872eaa176fe5bd55a165fa82ef5220ad1bd025ac03d7bb89f"
+        },
+        {
+          "path": "assets/sounds/voice2.ogg",
+          "size": 7020,
+          "sha256": "517accc19a4fef3b51909a84abc64e12c04bd9854c3c349c801314b1f091de1f"
+        },
+        {
+          "path": "assets/sounds/voice3.ogg",
+          "size": 7099,
+          "sha256": "81bc833683d248d5ae8eeaf0dc6c5c0bff9f76244ac801ed3d29f86caa0510b8"
+        },
+        {
+          "path": "assets/sounds/voice4.ogg",
+          "size": 7363,
+          "sha256": "919ca36ceacf0f54bfdaedfcb16c07233eee946b8f325b439f71bdc0a40448b1"
+        },
+        {
+          "path": "assets/sounds/voice5.ogg",
+          "size": 7195,
+          "sha256": "bb8d5363a6153ceab788a9cca2ea9e0e50952abf94008295a0bec635ad21528d"
+        },
+        {
+          "path": "assets/sounds/voice6.ogg",
+          "size": 7119,
+          "sha256": "34882f12cdae7a7711bcbba694f9e3bdbd08702ac24f91fc6295d6cbee7b45a0"
+        },
+        {
+          "path": "assets/sounds/voice7.ogg",
+          "size": 7061,
+          "sha256": "b26a607b81188cec04fb56344b2a2faf31a8403f8f99c896fd2b34c9028a12d8"
+        },
+        {
+          "path": "assets/sounds/voice8.ogg",
+          "size": 7164,
+          "sha256": "a06b4063030f6aff437c36ec54dd11ff26d298fff4744fe29c955526499ffc6d"
+        },
+        {
+          "path": "assets/sounds/voice9.ogg",
+          "size": 7166,
+          "sha256": "d1f054c3525d64ed98e52a52add04ff41a29981d79c0b82dae8a64022b6ce3da"
+        },
+        {
+          "path": "assets/sounds/whoosh.ogg",
+          "size": 9912,
+          "sha256": "9014c03fbfb370b5bef3059e7cec1f9e6d75e3897ab8cb36c5050b58be9ef7e8"
+        },
+        {
+          "path": "assets/sounds/whoosh1.ogg",
+          "size": 12902,
+          "sha256": "c7975770c4554f86eb278aa69e6b986ef4f951ed37bdc073525bfba6eeeda5ac"
+        },
+        {
+          "path": "assets/sounds/whoosh2.ogg",
+          "size": 12848,
+          "sha256": "715309d75ea5eb1d96b9665a616b88a8100df8ff1596cc4fe476d50471a7cc84"
+        },
+        {
+          "path": "assets/sounds/whoosh_long.ogg",
+          "size": 114181,
+          "sha256": "c38827de5d8053e5684726195b7c23845cd53ccf91cfc979f7b82fc61daa75bf"
+        },
+        {
+          "path": "assets/sounds/win.ogg",
+          "size": 36566,
+          "sha256": "f4f4345a8380eb84a2cd7dd8a7e9b5bdcdc0943b0d3a25175979caec897f25bb"
+        },
+        {
+          "path": "games/20-minutes/Build/20minutes.data.part1",
+          "size": 20866662,
+          "sha256": "57fde17994491c05b1687dbac2ff24707c15f78d2e8a61ffb530c64ccc7c42b2"
+        },
+        {
+          "path": "games/20-minutes/Build/20minutes.data.part2",
+          "size": 10052265,
+          "sha256": "8585984f11827c95060d24dc8143a7b1a144997c1c4f856641bd370a81b12825"
+        },
+        {
+          "path": "games/20-minutes/Build/20minutes.framework.js",
+          "size": 544226,
+          "sha256": "37d2bc5bb7abb8e2a5c4325ee5c9ed3e6d71a796b370a5f2843bf08b3e9b160e"
+        },
+        {
+          "path": "games/20-minutes/Build/20minutes.loader.js",
+          "size": 11034,
+          "sha256": "b33fd4b785c16efd50762d01997c82aeba699c9b1a72c52a27b4cf03e2ccfe99"
+        },
+        {
+          "path": "games/20-minutes/Build/20minutes.wasm.part1",
+          "size": 20866662,
+          "sha256": "b9e754df934da14ffa5064434a16493024ce9cdd3bc58d98d116b6d2f5e9e844"
+        },
+        {
+          "path": "games/20-minutes/Build/20minutes.wasm.part2",
+          "size": 5864515,
+          "sha256": "60796d6b962ab3ed5c2cd6f5d35f57a037f49f7f45c507abf21c9b11206aedad"
+        },
+        {
+          "path": "games/20-minutes/index.html",
+          "size": 6048,
+          "sha256": "820fdb17d599e665830d46c1d5f5de996ff9b3a041e0ebcd56e6574566d8751e"
+        },
+        {
+          "path": "games/20-minutes/installed.json",
+          "size": 1609,
+          "sha256": "0f8842f65ab6b6267b795aa28e5df96e3bafd6216e4703fcc1ea97e504ebaa0a"
+        },
+        {
+          "path": "games/20-minutes/TemplateData/favicon.ico",
+          "size": 13275,
+          "sha256": "03bc9b4583617dbe8d17c64ea51c7942c0e396011d6e0b820c247626b30e76ee"
+        },
+        {
+          "path": "games/20-minutes/TemplateData/fullscreen-button.png",
+          "size": 175,
+          "sha256": "21221581673a54b8139d408d4a3f8d2b879e86827d4b6fc53b995ff7a99ee3e9"
+        },
+        {
+          "path": "games/20-minutes/TemplateData/progress-bar-empty-dark.png",
+          "size": 96,
+          "sha256": "bbee7131afe8a3365906240d89184dc86234c119467f390bc4bc6802328fdb4d"
+        },
+        {
+          "path": "games/20-minutes/TemplateData/progress-bar-empty-light.png",
+          "size": 109,
+          "sha256": "143696c060ad43d6c30f19ff5f49000927a139a2a1e4c9f45fafaa2b90d7d2be"
+        },
+        {
+          "path": "games/20-minutes/TemplateData/progress-bar-full-dark.png",
+          "size": 74,
+          "sha256": "3306a6244dcb3926fca38a28e3ced589df8ff1beed955eb17c0bbf01c918bc62"
+        },
+        {
+          "path": "games/20-minutes/TemplateData/progress-bar-full-light.png",
+          "size": 84,
+          "sha256": "12395ea785480c5cdf12fade6e6cbf49666d5bb1cef7240c113dbcba6bdc5c87"
+        },
+        {
+          "path": "games/20-minutes/TemplateData/style.css",
+          "size": 1375,
+          "sha256": "2c7a880bb98e01c2792486357b3faa9c3a6a490a962074e9c4321a515069289d"
+        },
+        {
+          "path": "games/20-minutes/TemplateData/unity-logo-dark.png",
+          "size": 1108,
+          "sha256": "4e105c5e3e467c0d20a83e445d18f55b966065bd1a1b05c4648733bf656ac43d"
+        },
+        {
+          "path": "games/20-minutes/TemplateData/unity-logo-light.png",
+          "size": 1108,
+          "sha256": "4c5d8f2b641c51b9f85402aa951aee1b9d899a4dd50d1a511b08f07955fd722f"
+        },
+        {
+          "path": "games/20-minutes/TemplateData/webgl-logo.png",
+          "size": 2031,
+          "sha256": "d8cb599074964a456d3804a23ad53c8c16b4e6ba74f3c226b5570354dc8285af"
+        },
+        {
+          "path": "games/buckshot-roulette/buckshot-roulette.apple-touch-icon.png",
+          "size": 36123,
+          "sha256": "39b03a8a2e8438df6a7d12dbe378bab52dcb57481cb783311dac17e1ab94da44"
+        },
+        {
+          "path": "games/buckshot-roulette/buckshot-roulette.audio.position.worklet.js",
+          "size": 3149,
+          "sha256": "347b512529c5dca302093f7b9de6d184dd09d10e9a6fba62cbab098a891b2368"
+        },
+        {
+          "path": "games/buckshot-roulette/buckshot-roulette.audio.worklet.js",
+          "size": 7298,
+          "sha256": "5b476a9c9ce642c0ee4256436d1bc31d9c38f868aca0f9a8e2a57c18d2dec2a3"
+        },
+        {
+          "path": "games/buckshot-roulette/buckshot-roulette.icon.png",
+          "size": 96911,
+          "sha256": "3abeda39c23d0e9e8620b6952da819060f57a55ceeaaf3d42cb7a59b36cdf50f"
+        },
+        {
+          "path": "games/buckshot-roulette/buckshot-roulette.js",
+          "size": 395638,
+          "sha256": "d699d384f6d105e5b1b55ab59add51f685b1eadf643401eb4bcfe852ced134d2"
+        },
+        {
+          "path": "games/buckshot-roulette/buckshot-roulette.pck.part1",
+          "size": 20276812,
+          "sha256": "b8eabeb3567e52aad199a940df4932618a8a44b52aa12b891390fc2cb97e34be"
+        },
+        {
+          "path": "games/buckshot-roulette/buckshot-roulette.pck.part10",
+          "size": 20276812,
+          "sha256": "17bd606bf4c544ae47382e02fa24fbee9ee04c85dccd507b803ce1c38966141c"
+        },
+        {
+          "path": "games/buckshot-roulette/buckshot-roulette.pck.part11",
+          "size": 20276812,
+          "sha256": "84ca1d0e9d6462c2e8386d41e315dbdc1e6ad0eb09aa67e0d49876c4a230da6e"
+        },
+        {
+          "path": "games/buckshot-roulette/buckshot-roulette.pck.part12",
+          "size": 20276812,
+          "sha256": "057f552f6cd5e95d39c90ed260b6c6c8b8a038c807d53f5cc26ae6101f20b9d9"
+        },
+        {
+          "path": "games/buckshot-roulette/buckshot-roulette.pck.part13",
+          "size": 20276812,
+          "sha256": "cd0176763aaa0610373dc4dc1e2d7a194a17a67a5d02d4e32142e888540a2591"
+        },
+        {
+          "path": "games/buckshot-roulette/buckshot-roulette.pck.part14",
+          "size": 20276812,
+          "sha256": "a21c2549fded9365e6a330c534e110207e2bd8256e6fb121a998ffa5ee917f82"
+        },
+        {
+          "path": "games/buckshot-roulette/buckshot-roulette.pck.part15",
+          "size": 20276812,
+          "sha256": "d8beeb4a297dd2c40e66d4c239e163766283ef5a7b8fbaa8dc74d0c541982ee1"
+        },
+        {
+          "path": "games/buckshot-roulette/buckshot-roulette.pck.part16",
+          "size": 20276812,
+          "sha256": "c6d238c86abd1cc074fe8f50dae965f283d288718ba36dd030f2141a839e17ad"
+        },
+        {
+          "path": "games/buckshot-roulette/buckshot-roulette.pck.part17",
+          "size": 20276800,
+          "sha256": "6f23c0cfdf76e297639895bef4e4d0e3e5e21a45920455fb933e350d7bc2ab55"
+        },
+        {
+          "path": "games/buckshot-roulette/buckshot-roulette.pck.part2",
+          "size": 20276812,
+          "sha256": "d98d33a14ecffa8004e011d497db8d88182b5baa05bcb7e4c6a66a96f0d9ff6c"
+        },
+        {
+          "path": "games/buckshot-roulette/buckshot-roulette.pck.part3",
+          "size": 20276812,
+          "sha256": "fb82644da6a1305b5fcfd91d6e8cfb275528b8d9baaa30ef7df98efec019ea08"
+        },
+        {
+          "path": "games/buckshot-roulette/buckshot-roulette.pck.part4",
+          "size": 20276812,
+          "sha256": "11a399490bf2a710bc787c7c30ec23ca7f508e7e697f4ca19045e6b9b20cc2b0"
+        },
+        {
+          "path": "games/buckshot-roulette/buckshot-roulette.pck.part5",
+          "size": 20276812,
+          "sha256": "26f465155f82528ca7c16734e1e71eff31dc991ef454e38da519b5ccb92b6786"
+        },
+        {
+          "path": "games/buckshot-roulette/buckshot-roulette.pck.part6",
+          "size": 20276812,
+          "sha256": "8a2fda36cc9daada888e90e18e89276b5af6cbb883d52402ea58b3ab46c303c9"
+        },
+        {
+          "path": "games/buckshot-roulette/buckshot-roulette.pck.part7",
+          "size": 20276812,
+          "sha256": "474057af9c2c38a861dca237a6e3fc68bc42063297070e1b84e8be5febdf4c88"
+        },
+        {
+          "path": "games/buckshot-roulette/buckshot-roulette.pck.part8",
+          "size": 20276812,
+          "sha256": "50fddc861348065a72bac0eb14e2de3f867e1abf0d98ce3685ca111f929ec23a"
+        },
+        {
+          "path": "games/buckshot-roulette/buckshot-roulette.pck.part9",
+          "size": 20276812,
+          "sha256": "b2a8e3e617687381d2b2c82c7cac22ecadc2de0b1185920931515aed81ac94f5"
+        },
+        {
+          "path": "games/buckshot-roulette/buckshot-roulette.png",
+          "size": 45121,
+          "sha256": "dd82156766ab2c46c22373c29ead36c064b9052cd70349ca01d9a4575dd2c578"
+        },
+        {
+          "path": "games/buckshot-roulette/buckshot-roulette.wasm.part1",
+          "size": 14481421,
+          "sha256": "89e4820907f5cb710af2836a562a25c98b5b413562a4d45898da8801b0fee55f"
+        },
+        {
+          "path": "games/buckshot-roulette/buckshot-roulette.wasm.part2",
+          "size": 14481421,
+          "sha256": "37f866439e5d1febb5bc91a762b32e2a47e08fe2090960ce5f79e77298d229d9"
+        },
+        {
+          "path": "games/buckshot-roulette/buckshot-roulette.wasm.part3",
+          "size": 14481419,
+          "sha256": "afd94703e0f143c2ab1fffdc84f4394aefebd946c6edbbd9b3958f30591401fa"
+        },
+        {
+          "path": "games/buckshot-roulette/index.html",
+          "size": 6787,
+          "sha256": "d116dec45434a97b033d8bc9e16728b89a173735931d90b9da10c58252622904"
+        },
+        {
+          "path": "games/buckshot-roulette/installed.json",
+          "size": 2593,
+          "sha256": "4082a86e27feae25d344a9a0ed04ca4a23d295a476a2fbc2bdfc9338bd90ec55"
+        },
+        {
+          "path": "games/buckshot-roulette/main.js",
+          "size": 1907,
+          "sha256": "04c1b3c7d6d92bd0913b593731f10e8f221fac85aae8e4558af6bc425f4f9730"
+        },
+        {
+          "path": "games/buckshot-roulette/style.css",
+          "size": 1316,
+          "sha256": "4b31216a759c778de8466bfa05ae10b6fd3b28d17065522000bc039ca981b45e"
+        },
+        {
+          "path": "games/celeste/_framework/Celeste.Wasm.mm.9z6j8mls2a.dll",
+          "size": 34816,
+          "sha256": "ebe5e504f31fe4a8807e55456f5eb03ed120ad442fd85e8a93d09fe3cbf441d3"
+        },
+        {
+          "path": "games/celeste/_framework/CelesteLoader.q3pjtt8p83.dll",
+          "size": 149504,
+          "sha256": "d6965a759ea8601a4b02ed4ff353c232abfff36b872768492393fb407ab5814f"
+        },
+        {
+          "path": "games/celeste/_framework/DepotDownloader.dniq4dji48.dll",
+          "size": 118784,
+          "sha256": "e968f6f2558c339d120795934189bc6e1b5e5496ce1310c03993a74378ef1a1f"
+        },
+        {
+          "path": "games/celeste/_framework/DnsOverHttps.ayxy9yxpns.dll",
+          "size": 22528,
+          "sha256": "9e5e4ada60840a5686ab780094bc31e2c9615e0ed1b4f076359fbbaea9b1327c"
+        },
+        {
+          "path": "games/celeste/_framework/dotnet.g7nha8y9r2.js",
+          "size": 90714,
+          "sha256": "94b939110ca20a528bf6da24df57f76c2f697829426b35222148032c1cf95768"
+        },
+        {
+          "path": "games/celeste/_framework/dotnet.native.3c5bj14kmu.wasm0",
+          "size": 20971520,
+          "sha256": "d1761559360c8e9194627b45cbbded4ac52e19a5d0bdca4930dc9402850b50ea"
+        },
+        {
+          "path": "games/celeste/_framework/dotnet.native.3c5bj14kmu.wasm1",
+          "size": 20971520,
+          "sha256": "d39796691deb100fd8a81f146475febd41818bd1dd6f39946fa6f311ce747a94"
+        },
+        {
+          "path": "games/celeste/_framework/dotnet.native.3c5bj14kmu.wasm2",
+          "size": 20971520,
+          "sha256": "0e979c7990b386c5b98016c8b7ee06a805512dd9e75b63856e15984b5ed40002"
+        },
+        {
+          "path": "games/celeste/_framework/dotnet.native.3c5bj14kmu.wasm3",
+          "size": 20971520,
+          "sha256": "1ce922748c89226665f5e233133e70bcf3040a48f905396d96c56a400db895b7"
+        },
+        {
+          "path": "games/celeste/_framework/dotnet.native.3c5bj14kmu.wasm4",
+          "size": 16194769,
+          "sha256": "74aca4b2c3decd9fcd00befcd240502353f72674308252ac9f93a5b4b419916a"
+        },
+        {
+          "path": "games/celeste/_framework/dotnet.native.ba7py2ecvk.js",
+          "size": 413009,
+          "sha256": "edc6b18c4d34f5a5685a00614319ed1a0236042bc43a86ddd5ebb3fdd89049ab"
+        },
+        {
+          "path": "games/celeste/_framework/dotnet.native.worker.ratb5i3t1q.mjs",
+          "size": 4943,
+          "sha256": "ed7924d3050bdf61efd8a84e6ee7488362630eedba3d68dbca9507f3865f6f78"
+        },
+        {
+          "path": "games/celeste/_framework/dotnet.runtime.tjpcm9se4j.js",
+          "size": 214306,
+          "sha256": "c5ab691bf670b96f06844717075870a556944c3a9bf1fa9467d925bda12a655e"
+        },
+        {
+          "path": "games/celeste/_framework/FNA.o1afbfp1vc.dll",
+          "size": 1072640,
+          "sha256": "64c8855808bfe7a798e8697308bc069a0d18b40f4e6357cf1d24c2b9a453c92c"
+        },
+        {
+          "path": "games/celeste/_framework/icudt_CJK.tjcz0u77k5.dat",
+          "size": 956416,
+          "sha256": "4992ed42745cd09930a8769bd155153fb4f7b813d2798cf1cc39e9c4fa549c79"
+        },
+        {
+          "path": "games/celeste/_framework/icudt_EFIGS.tptq2av103.dat",
+          "size": 550832,
+          "sha256": "f1f22d7ad618f24434c30ea8c704cb893de85e50701caba66de3f6a51178c937"
+        },
+        {
+          "path": "games/celeste/_framework/icudt_no_CJK.lfu7j35m59.dat",
+          "size": 1107168,
+          "sha256": "2fbb15ecd1183f7eff42bd853c278fa39709a918135d1c061eec05e50fb435fb"
+        },
+        {
+          "path": "games/celeste/_framework/Jdenticon.nrz6664d5v.dll",
+          "size": 98816,
+          "sha256": "9318959f0e46a9706dbac75b7ea8633ff120b32eb892ef70faacee4ec9559207"
+        },
+        {
+          "path": "games/celeste/_framework/KeraLua.bs2ow45vul.dll",
+          "size": 30720,
+          "sha256": "e51bf9b4393cbfd9940838c12ce6d68a56d6fe062c22b1a975c0db29351b79ab"
+        },
+        {
+          "path": "games/celeste/_framework/MAB.DotIgnore.fguwxk910c.dll",
+          "size": 17920,
+          "sha256": "2fc3dfa092b7b43b4cd2777f47de44cfbf222ff0b8ac65106c417ea9e3f69f13"
+        },
+        {
+          "path": "games/celeste/_framework/Microsoft.CSharp.j2vy9drzo8.dll",
+          "size": 301568,
+          "sha256": "cb3e3bac098de8b3097a867b6bd54b68e2bbf646b8aaf417156a1f5645e48e6f"
+        },
+        {
+          "path": "games/celeste/_framework/Microsoft.VisualBasic.Core.8qwxxj3ri7.dll",
+          "size": 418816,
+          "sha256": "10ff63a1f182e60289478183e8843259752dc485dab7a18c8cd5cb7afc2b5be2"
+        },
+        {
+          "path": "games/celeste/_framework/Microsoft.VisualBasic.l46z9aas2w.dll",
+          "size": 7168,
+          "sha256": "3b451ecae849a65fb3bf3d35000a37de2ca65c633a719d16e4bba84d42e9c41a"
+        },
+        {
+          "path": "games/celeste/_framework/Microsoft.Win32.Primitives.954o4esyad.dll",
+          "size": 5632,
+          "sha256": "fde624591a61b793316092d739e9199d0f1366cd3fdae52287f54b6484558e4c"
+        },
+        {
+          "path": "games/celeste/_framework/Microsoft.Win32.Registry.6hq7ni40kx.dll",
+          "size": 23040,
+          "sha256": "cac0960b6a9d0f882a48770b1f77b6653a60e6d1bbf9ba559f3c93e1c39de493"
+        },
+        {
+          "path": "games/celeste/_framework/Mono.Cecil.7r7tpqbd1c.dll",
+          "size": 361472,
+          "sha256": "831dca77470d85cb6ffbea3072daa7a3df5b7c9fcfd9c3f43674a9be99d4bfcf"
+        },
+        {
+          "path": "games/celeste/_framework/Mono.Cecil.Mdb.4lzcss0sz9.dll",
+          "size": 39936,
+          "sha256": "28cb367972bdc1cd43e4006306af2fd96d37f4ed4b239ee90e1dc7237a93af7f"
+        },
+        {
+          "path": "games/celeste/_framework/Mono.Cecil.Pdb.p9wkptuf3z.dll",
+          "size": 90112,
+          "sha256": "a332332633fbcb20e8d50e49b4db7bd1557721417122cf0c5f4c42f2332391d0"
+        },
+        {
+          "path": "games/celeste/_framework/Mono.Cecil.Rocks.143a4x1ehj.dll",
+          "size": 27136,
+          "sha256": "bf992f3dce364ebcc3200fa7832ef07e20b4e2dbc3a8a6213ce44e3d239db984"
+        },
+        {
+          "path": "games/celeste/_framework/MonoMod.Backports.8wlwrq8nas.dll",
+          "size": 27648,
+          "sha256": "d819eac61b89583a338422d98beec3e56db008ef2666148e3a3b9086d36cfd74"
+        },
+        {
+          "path": "games/celeste/_framework/MonoMod.Core.2deugzruze.dll",
+          "size": 240128,
+          "sha256": "365021c01bfacfcd79db00873f6852386cde2468b99fbd3f2ae92f6a8f8f4daa"
+        },
+        {
+          "path": "games/celeste/_framework/MonoMod.Iced.gush0zqn4t.dll",
+          "size": 645632,
+          "sha256": "4878f8ca6c08115073d424ddd71e4085e2169aa9fc75481bd1525138196c898f"
+        },
+        {
+          "path": "games/celeste/_framework/MonoMod.ILHelpers.kx86d12776.dll",
+          "size": 4096,
+          "sha256": "48dc026ce6926379ea1d8e77ef6fde91b86687400a3579afb3d77c15cd52ab95"
+        },
+        {
+          "path": "games/celeste/_framework/MonoMod.Patcher.8svz7vbkfk.dll",
+          "size": 75776,
+          "sha256": "5881f75d3b66fb6adc9850e316f11d90e1f896d7ee92b34a1fb82f5a05ec79a2"
+        },
+        {
+          "path": "games/celeste/_framework/MonoMod.RuntimeDetour.5nz3ys6oee.dll",
+          "size": 73216,
+          "sha256": "cf76155295df98e7f143d8b6d529607f3c37c200c1c29747e893f850f2fe9266"
+        },
+        {
+          "path": "games/celeste/_framework/MonoMod.RuntimeDetour.HookGen.zm5nzmpsgh.dll",
+          "size": 28672,
+          "sha256": "b5d89808e792e57ca14c958c428ee246ff4354cc9c2a563bfd2d04f785688d22"
+        },
+        {
+          "path": "games/celeste/_framework/MonoMod.Utils.eqn5zdq21n.dll",
+          "size": 338944,
+          "sha256": "667e8062ed6fc8ee16ed4be6174e2a48b437412fde62385d1bfa4eae0056de56"
+        },
+        {
+          "path": "games/celeste/_framework/mscorlib.tiu6stdi3r.dll",
+          "size": 49152,
+          "sha256": "fb9fd57845a30dd9fc3ab74c158a0a66014667f12185595727df9f25f03cb9ec"
+        },
+        {
+          "path": "games/celeste/_framework/NETCoreifier.4q8zidru0c.dll",
+          "size": 25088,
+          "sha256": "14132d4481bd9da2ccd2d10ce0647cc0c576252bee6e26417ff034955cecdaad"
+        },
+        {
+          "path": "games/celeste/_framework/netstandard.92xukzzkul.dll",
+          "size": 90112,
+          "sha256": "1fcd06efdf790098ad6ef71c4172bab4d6df7402264051abce9b267c21240ebd"
+        },
+        {
+          "path": "games/celeste/_framework/Newtonsoft.Json.a56zs13vug.dll",
+          "size": 712464,
+          "sha256": "22c649f75fce5be7c7ccda8880473b634ef69ecf33f5d1ab8ad892caf47d5a07"
+        },
+        {
+          "path": "games/celeste/_framework/NLua.d5y6vosf1e.dll",
+          "size": 92160,
+          "sha256": "615153315f74595a5463eab8f369b4455a86da6763a82dc74ec143663a56e60c"
+        },
+        {
+          "path": "games/celeste/_framework/protobuf-net.Core.yf9gc3my4x.dll",
+          "size": 302080,
+          "sha256": "321449a78e028329b8bdb2d4b56ae7cb56529a017d101233b3bbe047ad90e260"
+        },
+        {
+          "path": "games/celeste/_framework/protobuf-net.ye3j5271n7.dll",
+          "size": 287232,
+          "sha256": "0ab57dea96e2177c5639b1f8d382cecfd0fddcf216b7e43d5ca8843b0146bca5"
+        },
+        {
+          "path": "games/celeste/_framework/QRCoder.wpaady2972.dll",
+          "size": 144384,
+          "sha256": "3c5674f67a97fd9ed38dd537d892ee9efd328afad4d6c1d67f99fde2c108dd57"
+        },
+        {
+          "path": "games/celeste/_framework/SteamKit2.t99s4nq645.dll",
+          "size": 6436352,
+          "sha256": "0f82bb8b45737336a82797747ffc5b5e0b1d56ba801c60f9b06903bccb082b88"
+        },
+        {
+          "path": "games/celeste/_framework/Steamworks.NET.jaz5em34sg.dll",
+          "size": 25600,
+          "sha256": "15a8f83573ea13b0d0a7328130479db4154156bdb06afe37aafe94bcc410354a"
+        },
+        {
+          "path": "games/celeste/_framework/System.AppContext.p47m0w8yr4.dll",
+          "size": 5120,
+          "sha256": "994d0c8426485ba4573442884473252d1c77d73d6d470268297637c55782884c"
+        },
+        {
+          "path": "games/celeste/_framework/System.Buffers.xhmwojafy3.dll",
+          "size": 5120,
+          "sha256": "1b228dae21f3ef259f733d52b845e0d5b94c7d76932523a9819932a92ce1ef69"
+        },
+        {
+          "path": "games/celeste/_framework/System.Collections.5lllj0gqvn.dll",
+          "size": 102912,
+          "sha256": "89d354dae2e3d34403b28429788d8731a9393616c5d52d517e946092849e42ba"
+        },
+        {
+          "path": "games/celeste/_framework/System.Collections.Concurrent.g07fe2p0yy.dll",
+          "size": 78848,
+          "sha256": "c088e6bf5c799bb6f640f8a68d7b0b08cd9f5a856f1da0f18e4e1a4461e64ca9"
+        },
+        {
+          "path": "games/celeste/_framework/System.Collections.Immutable.dho4yabhop.dll",
+          "size": 241152,
+          "sha256": "0ff1f6df4e508e2b992818570020ed0d848c726240477158c2225ded2ef77a82"
+        },
+        {
+          "path": "games/celeste/_framework/System.Collections.NonGeneric.q3rk8b6eet.dll",
+          "size": 37888,
+          "sha256": "ca450b2351d97aa9a1cd2b7a02b4551e67ad05be7876000068cb8740ee7df8bf"
+        },
+        {
+          "path": "games/celeste/_framework/System.Collections.Specialized.lu1uddds7l.dll",
+          "size": 37888,
+          "sha256": "ddb54a60924f6eee5bd85925cdeb1758cc4a5c981df8b868a6933f2616da2ae7"
+        },
+        {
+          "path": "games/celeste/_framework/System.ComponentModel.Annotations.4j3j8mevf0.dll",
+          "size": 92672,
+          "sha256": "60a71f430807b23dc0beaf55ebba277a2527d8f20ce26a357e9e0771af500e60"
+        },
+        {
+          "path": "games/celeste/_framework/System.ComponentModel.b4mc5qpia3.dll",
+          "size": 6144,
+          "sha256": "0528c312d9ff78c8f8143f3f2c7b53c83067a121e825c5e6ae9434ed96555ac2"
+        },
+        {
+          "path": "games/celeste/_framework/System.ComponentModel.DataAnnotations.1jf2c9ougx.dll",
+          "size": 6656,
+          "sha256": "1d0b9ea53082859f3b6769b73a5b497c7b156666f58471e4d048b2a51cf756a9"
+        },
+        {
+          "path": "games/celeste/_framework/System.ComponentModel.EventBasedAsync.00ghjigtdo.dll",
+          "size": 16384,
+          "sha256": "4026de77511b92962c952962436257805bd3c435deb3f4da4fd62155c97a7710"
+        },
+        {
+          "path": "games/celeste/_framework/System.ComponentModel.Primitives.451fghecw8.dll",
+          "size": 32256,
+          "sha256": "8887e76fbe10c1770d1ded118f13c6833b3b11f6caaf54e1e09384b6a917a206"
+        },
+        {
+          "path": "games/celeste/_framework/System.ComponentModel.TypeConverter.w6r7ljaxg7.dll",
+          "size": 306688,
+          "sha256": "9839ad4d88e0766bb07ad69301dca1dc2d1e7f166543d7358f8fe5aac31a4508"
+        },
+        {
+          "path": "games/celeste/_framework/System.Configuration.uvmbdbimyd.dll",
+          "size": 9216,
+          "sha256": "9a217908ea86fdf4769cbf42258949d924cbddcb6e7b56b7600220d72f82356e"
+        },
+        {
+          "path": "games/celeste/_framework/System.Console.chpwjx2rvr.dll",
+          "size": 44032,
+          "sha256": "00c0e86ba01842c7926558adf8204266f17224e8a82f828bddf461741e3b56b2"
+        },
+        {
+          "path": "games/celeste/_framework/System.Core.b1cfsc9bq2.dll",
+          "size": 12800,
+          "sha256": "af867e938b6131b279892179717aab405109dd2361d38b4f02eb9e1866fd021e"
+        },
+        {
+          "path": "games/celeste/_framework/System.Data.9gy7mg65zc.dll",
+          "size": 14848,
+          "sha256": "2960980062a3bcb1721a3be622439347515c7da0cdb8ab110930f55750ceedac"
+        },
+        {
+          "path": "games/celeste/_framework/System.Data.Common.hda54p7oxh.dll",
+          "size": 1008128,
+          "sha256": "3b4437c9b513741d8afd379d987097e5a6a6bdd7c5aad302f459db523cdc9231"
+        },
+        {
+          "path": "games/celeste/_framework/System.Data.DataSetExtensions.sfn7wqsyn6.dll",
+          "size": 5632,
+          "sha256": "687a3706316b48f51206a388a666852fd84109a041dbebf3a967d60c232a9e5a"
+        },
+        {
+          "path": "games/celeste/_framework/System.Diagnostics.Contracts.lxhlwn7os0.dll",
+          "size": 6144,
+          "sha256": "f7657c496a3c6bcffb91d26cd9a67e0e80fecd9441c729039bf139ff56840bd6"
+        },
+        {
+          "path": "games/celeste/_framework/System.Diagnostics.Debug.5g3a7ytmby.dll",
+          "size": 5632,
+          "sha256": "0b519af10f5e0067e985a558fc7e19012efffa354062e05d00cff773cfc48068"
+        },
+        {
+          "path": "games/celeste/_framework/System.Diagnostics.DiagnosticSource.xzefj5xtg3.dll",
+          "size": 192512,
+          "sha256": "538f8e4f21bd950bdb28e2b38416e20aa7cf7023a30b6b8d3ca1fdbb2548358d"
+        },
+        {
+          "path": "games/celeste/_framework/System.Diagnostics.FileVersionInfo.tdd5jrxj0e.dll",
+          "size": 12800,
+          "sha256": "ff1d2e892ff129d3ab8b9640899c426b41876d4bfecb2594d1380906103a51b8"
+        },
+        {
+          "path": "games/celeste/_framework/System.Diagnostics.Process.sd3d1op743.dll",
+          "size": 46592,
+          "sha256": "a05c319bcc5dc983a0f067592032b76627d5f8478902a4c2cd83c55f5797174c"
+        },
+        {
+          "path": "games/celeste/_framework/System.Diagnostics.StackTrace.nihd60711w.dll",
+          "size": 15872,
+          "sha256": "11f0138739b567c1ef4986e6e633c29bc9b11071b577dadfc5761dcb64772550"
+        },
+        {
+          "path": "games/celeste/_framework/System.Diagnostics.TextWriterTraceListener.6tk12mdbbu.dll",
+          "size": 21504,
+          "sha256": "66f67d36ce62b64cac6c45ced5e82ddd576dc7056e3322ded6add7d2acf97e38"
+        },
+        {
+          "path": "games/celeste/_framework/System.Diagnostics.Tools.tm7ishylx6.dll",
+          "size": 5120,
+          "sha256": "db28aca7bf215fc0fce0cd4ce4f89b95670307e1add7fe9900389d3da343beff"
+        },
+        {
+          "path": "games/celeste/_framework/System.Diagnostics.TraceSource.hq4hv4qomz.dll",
+          "size": 48640,
+          "sha256": "39e1c03f4d4c82f45ad4c645f7a8c141423d255ef3a5827feec5d526c8d37a38"
+        },
+        {
+          "path": "games/celeste/_framework/System.Diagnostics.Tracing.8y42lmauvb.dll",
+          "size": 6144,
+          "sha256": "700dddbdee9a6782dbefd2a884a567e9eaf2e28d0977a3ff12bee0f8b46286b8"
+        },
+        {
+          "path": "games/celeste/_framework/System.Drawing.Primitives.zncexwv1zy.dll",
+          "size": 54784,
+          "sha256": "6157871b295c7d06cdf7fa01536faf479c4e8cbf6b71640ca991eaf273db6275"
+        },
+        {
+          "path": "games/celeste/_framework/System.Drawing.prnsx6nurj.dll",
+          "size": 10240,
+          "sha256": "55f0be8ecd6403561863a765685a9449b8a8465962d1356c6c7c2ec20012897f"
+        },
+        {
+          "path": "games/celeste/_framework/System.Dynamic.Runtime.e8tkoh6b37.dll",
+          "size": 6144,
+          "sha256": "02139fecf20ce708cbe76701c2774331c24d2a0093c02e90d104109a79781c92"
+        },
+        {
+          "path": "games/celeste/_framework/System.Formats.Asn1.oi5q17ivzo.dll",
+          "size": 87040,
+          "sha256": "9064fdb8d04aac0ca51ee3ed64835a6c01286e022a2d109991f9dcbd730b5942"
+        },
+        {
+          "path": "games/celeste/_framework/System.Formats.Tar.mwj2iuz304.dll",
+          "size": 28672,
+          "sha256": "bab417a5b528e9e6dc2e78ab733646de2d5b821d68d53d4f18f16a235aaf09a1"
+        },
+        {
+          "path": "games/celeste/_framework/System.Globalization.3nmozrb8op.dll",
+          "size": 5632,
+          "sha256": "9f8765cbbb6e2a343aca0a676f2e3bc5e3b01b9e5a3500b8d8a936c60e5d3576"
+        },
+        {
+          "path": "games/celeste/_framework/System.Globalization.Calendars.as188w5hew.dll",
+          "size": 5632,
+          "sha256": "f62c0ddda58453f5d25e02063bf5fb99a9c1a1fdbdb2bde04606afe169fd0bcd"
+        },
+        {
+          "path": "games/celeste/_framework/System.Globalization.Extensions.ngm2ngudio.dll",
+          "size": 5632,
+          "sha256": "37b52898d323bc456ab2d0b8c42c3fc9208570e5ec4ed5eb62bcd95862d1e890"
+        },
+        {
+          "path": "games/celeste/_framework/System.IO.b2pr8xs2t8.dll",
+          "size": 5120,
+          "sha256": "5ddc606c1a674b92bcf6ef8ca2aee3186d19ebd882c9ee6845fd5728556e42fe"
+        },
+        {
+          "path": "games/celeste/_framework/System.IO.Compression.0spod18c6g.dll",
+          "size": 157696,
+          "sha256": "80e952735cd5b4be574c91f30a813bb8e42751f63e06121c9465f6e12e16c582"
+        },
+        {
+          "path": "games/celeste/_framework/System.IO.Compression.Brotli.o53t9sun05.dll",
+          "size": 18432,
+          "sha256": "3ceed4d2ae5380a4485418397966b3e43a0218f3e09ddec951631492d3cf81cf"
+        },
+        {
+          "path": "games/celeste/_framework/System.IO.Compression.FileSystem.vln5lh6vqy.dll",
+          "size": 5120,
+          "sha256": "c33f29a8be6f8cae6ecb6841cb8a08664f65eaeb98d31017ebaf0d8e71e19e31"
+        },
+        {
+          "path": "games/celeste/_framework/System.IO.Compression.ZipFile.q31yuex2ud.dll",
+          "size": 43520,
+          "sha256": "16a0dd5f38c2dfe15427c09cf5995b0f33314949267ee09cb08801875835d61b"
+        },
+        {
+          "path": "games/celeste/_framework/System.IO.FileSystem.AccessControl.fnu5al3ovb.dll",
+          "size": 22016,
+          "sha256": "6b18127cf070b161402b1d7841522cb748c1e4a2dae88048aeb42419febb5dd2"
+        },
+        {
+          "path": "games/celeste/_framework/System.IO.FileSystem.DriveInfo.8d1jmniatz.dll",
+          "size": 13824,
+          "sha256": "5440f3264d41019eca49ec983021b50832b20c74cfe08a2053a24c289b32c4df"
+        },
+        {
+          "path": "games/celeste/_framework/System.IO.FileSystem.Primitives.fk5x04ht9u.dll",
+          "size": 5120,
+          "sha256": "9185efcbeee6992fc5a472e86c70800aa822466b90c4a872e96d5daac6a0420f"
+        },
+        {
+          "path": "games/celeste/_framework/System.IO.FileSystem.vhz2sqrhaa.dll",
+          "size": 5632,
+          "sha256": "cdab90a27b41ae5cbb3cef9ecb1a4bd2ee838b603706649e025bcea605a8acb6"
+        },
+        {
+          "path": "games/celeste/_framework/System.IO.FileSystem.Watcher.yvpns4yrbn.dll",
+          "size": 23040,
+          "sha256": "3211cf6fedcff3c1fdee9b14c711af1c2013c92388a269168925b8ecad33c886"
+        },
+        {
+          "path": "games/celeste/_framework/System.IO.Hashing.7odo4y9avc.dll",
+          "size": 56104,
+          "sha256": "37b7a61f1c66ec1213cafdc54802e824022b81b0d978d9ec732b8aa7e35ea237"
+        },
+        {
+          "path": "games/celeste/_framework/System.IO.IsolatedStorage.w5ye196ago.dll",
+          "size": 25088,
+          "sha256": "8c1683411f490d77a1c3869d38404b0139ab013276d28e67fad53c83cbe4ceca"
+        },
+        {
+          "path": "games/celeste/_framework/System.IO.MemoryMappedFiles.bpg7e4kxfi.dll",
+          "size": 39936,
+          "sha256": "b1d18ece27eb3f81b666e5544119e04a029cbd5f51ed2cfd2ae0f48fa50ebd82"
+        },
+        {
+          "path": "games/celeste/_framework/System.IO.Pipelines.pn8naafqzv.dll",
+          "size": 68096,
+          "sha256": "95adee52e6712c07097a513e0d7d45e5d4fbd543b1d50d9866b41de7cb4630db"
+        },
+        {
+          "path": "games/celeste/_framework/System.IO.Pipes.3mevbvnrf4.dll",
+          "size": 32256,
+          "sha256": "bb52b46efc6134ca1727e00ea7be20c870ef854e7a94c91c226fc2bb76028e7c"
+        },
+        {
+          "path": "games/celeste/_framework/System.IO.Pipes.AccessControl.tci6ms5xkr.dll",
+          "size": 13312,
+          "sha256": "9307cc7c306b29abf81326e0c9867af22511c6f503af80826d6c7a730399e934"
+        },
+        {
+          "path": "games/celeste/_framework/System.IO.UnmanagedMemoryStream.g4swkml3uq.dll",
+          "size": 5632,
+          "sha256": "a0edf08a0f7df7be8e8f84ab83b89329d472d65c3e61e14dfd8ec1786af2fd9a"
+        },
+        {
+          "path": "games/celeste/_framework/System.Linq.AsyncEnumerable.s1gehfggmt.dll",
+          "size": 446464,
+          "sha256": "c095bcd919bfa69e71b8504e202e2b9ab01ebcccf530da3fb11df7f2e5850248"
+        },
+        {
+          "path": "games/celeste/_framework/System.Linq.Expressions.1vkvgh5gsb.dll",
+          "size": 565248,
+          "sha256": "a34003ee4fb7788d984c8ef8e0433bfcb0bb3408edc3a370345fec019628f8c6"
+        },
+        {
+          "path": "games/celeste/_framework/System.Linq.ngjjzpxx60.dll",
+          "size": 190464,
+          "sha256": "47402620abce4950232fc46e0db1c097e96cc4c668c6c56f7a8229115e740090"
+        },
+        {
+          "path": "games/celeste/_framework/System.Linq.Parallel.foox54ytqj.dll",
+          "size": 212480,
+          "sha256": "2f102675ca63dc38572919616ab34e5632da24d837e362346c75afa565f6e84b"
+        },
+        {
+          "path": "games/celeste/_framework/System.Linq.Queryable.dso760s4xg.dll",
+          "size": 68608,
+          "sha256": "c3008191211666b3c25c9bca1fc88e3d3385d457dff658e817b0772d62de0544"
+        },
+        {
+          "path": "games/celeste/_framework/System.Memory.opvdrtxayu.dll",
+          "size": 45568,
+          "sha256": "cc00dc15480635132fd980bf84b9b74460eaa9e19c07b296913a434c8b78d77e"
+        },
+        {
+          "path": "games/celeste/_framework/System.mg89w5jal8.dll",
+          "size": 39424,
+          "sha256": "ea684e6b1906dcd6da923cdbe2ddb2555cb6801c1e1cfe4657519ff321ce9a1d"
+        },
+        {
+          "path": "games/celeste/_framework/System.Net.Http.e7627iewmu.dll",
+          "size": 286208,
+          "sha256": "ea5a0da16f14bebd1dfdb259960ba8d06aa12fbb55634b3b61dabb3a7344ce98"
+        },
+        {
+          "path": "games/celeste/_framework/System.Net.Http.Json.3xxrfhgvi2.dll",
+          "size": 46080,
+          "sha256": "890892d1c772291fb50d9f010403cb021b9f5b4517020f2d16d52961246d4302"
+        },
+        {
+          "path": "games/celeste/_framework/System.Net.HttpListener.a561r6odni.dll",
+          "size": 46080,
+          "sha256": "a297496031bf4906b7f9f0417c726381dfd73803450c9df4e09d5331d02c1b25"
+        },
+        {
+          "path": "games/celeste/_framework/System.Net.Mail.9x66934y9n.dll",
+          "size": 95232,
+          "sha256": "8dbdb0ea4483e79855da22d1f7f46e9f3ff6986cc81e4c9d4e74cb75798cc3b9"
+        },
+        {
+          "path": "games/celeste/_framework/System.Net.NameResolution.5vhvotcfhr.dll",
+          "size": 14336,
+          "sha256": "319829c880e553d02e8241f03db3dba78941798e3ff8e2e1e07632ccdb2a0a8b"
+        },
+        {
+          "path": "games/celeste/_framework/System.Net.NetworkInformation.fdyg6s30eg.dll",
+          "size": 32256,
+          "sha256": "03f84a818b548a55633ab8a57fefd9957f70e18fa4bfd31a74251e395774a6f7"
+        },
+        {
+          "path": "games/celeste/_framework/System.Net.Ping.20ch5uihuo.dll",
+          "size": 17920,
+          "sha256": "02142b7b9e5a0aff394e15dc26c2c6d1c490a7b52796ace5c188ee510cbe8f54"
+        },
+        {
+          "path": "games/celeste/_framework/System.Net.Primitives.jeltorgcrb.dll",
+          "size": 97280,
+          "sha256": "658a41fa99a02a92b8e07e5485d2c0a60178a459241be79bd3ed9a52b3db4fb5"
+        },
+        {
+          "path": "games/celeste/_framework/System.Net.Quic.x4yvy1rzpo.dll",
+          "size": 29184,
+          "sha256": "6fcbd45483196bf8cb75b63d5d575c8cad77684edca1266fac0d088b889fb96c"
+        },
+        {
+          "path": "games/celeste/_framework/System.Net.Requests.avfdr4hlvd.dll",
+          "size": 55808,
+          "sha256": "966ce69d36b1baf70082165183f0bcce176e7c566b60046f6348f4f536a850fb"
+        },
+        {
+          "path": "games/celeste/_framework/System.Net.Security.mvi1w0tt1j.dll",
+          "size": 104448,
+          "sha256": "2eba6b64dfdc86ff8b33b89950397e5874a73952d28aff04438c60b36a62383e"
+        },
+        {
+          "path": "games/celeste/_framework/System.Net.ServerSentEvents.fxo33jf7n2.dll",
+          "size": 30720,
+          "sha256": "f35f1e7b9157460d493bc67b863fd5caa110e736dfba8ea180e9130b599e8780"
+        },
+        {
+          "path": "games/celeste/_framework/System.Net.ServicePoint.76c86pbbv1.dll",
+          "size": 5120,
+          "sha256": "61d6b0b5251f7b73eebb96a7fbc5ccfdde7c08d7a63e1348cec383c74edba445"
+        },
+        {
+          "path": "games/celeste/_framework/System.Net.Sockets.spmw5upbgz.dll",
+          "size": 64512,
+          "sha256": "0018f895ec48f913dd2e9eb3f0ad900dacd59f4e0b1904b6538429fda82f2205"
+        },
+        {
+          "path": "games/celeste/_framework/System.Net.ucsgl738qt.dll",
+          "size": 6656,
+          "sha256": "8ed4fd1115707a027615621f92ee8b4b336581aea7ecc5ff163009ec1d009982"
+        },
+        {
+          "path": "games/celeste/_framework/System.Net.WebClient.oqxsf8q46q.dll",
+          "size": 46080,
+          "sha256": "d0c8e8d1833526da7cf9120dfeaee98a2b8c19a0bbe4b1fcc7a3743941d35654"
+        },
+        {
+          "path": "games/celeste/_framework/System.Net.WebHeaderCollection.fujc7qih3j.dll",
+          "size": 23040,
+          "sha256": "775ec129cfc2681a3649d4ffe9fae421a5df310631af09e4ea8db145936bb6cc"
+        },
+        {
+          "path": "games/celeste/_framework/System.Net.WebProxy.5d00gmh3yx.dll",
+          "size": 11776,
+          "sha256": "2706dba83e57e086c2d1cd904fcbdbbbfab101bc28ab1720a95278048c085d19"
+        },
+        {
+          "path": "games/celeste/_framework/System.Net.WebSockets.Client.angxm5ef52.dll",
+          "size": 42496,
+          "sha256": "867c76d02da510842296f725f1fe78c945fcb80fabbf1e81d9ca48c1b668d393"
+        },
+        {
+          "path": "games/celeste/_framework/System.Net.WebSockets.fvnqtrq74d.dll",
+          "size": 98816,
+          "sha256": "a51b130aa99369fdd5c8a68f7341387530a22066aa045825e8190ef861b0090f"
+        },
+        {
+          "path": "games/celeste/_framework/System.Numerics.7le3wu1816.dll",
+          "size": 5120,
+          "sha256": "652b906ad572fbb1c0a5d04f59e70413ca122e28a3a1d21f0aa31e356baf3703"
+        },
+        {
+          "path": "games/celeste/_framework/System.Numerics.Vectors.6khw88yfre.dll",
+          "size": 5632,
+          "sha256": "e628c2c7d12432b675bc05b0faff54bc63ef639e1bf364026a81eb827b5c4567"
+        },
+        {
+          "path": "games/celeste/_framework/System.ObjectModel.32n5thctmn.dll",
+          "size": 31232,
+          "sha256": "fb24648b606232520c71035dd876199a9687c7a24843c37e2f9dd451946627fb"
+        },
+        {
+          "path": "games/celeste/_framework/System.Private.CoreLib.e845euk8da.dll",
+          "size": 4912640,
+          "sha256": "52154288c19bd4f9949d6bbc767fb5c3613a535a48b4c29e9da0803a6244c711"
+        },
+        {
+          "path": "games/celeste/_framework/System.Private.DataContractSerialization.6xub4lqhqu.dll",
+          "size": 849408,
+          "sha256": "4a493a043dc194942d61359624e8c0f64ee826b7ae8e1da3db0dccea143321a0"
+        },
+        {
+          "path": "games/celeste/_framework/System.Private.Uri.1ibgdo48o1.dll",
+          "size": 95232,
+          "sha256": "396b22c0c121a4987d82115a994c78f17e2858ea0d044c9c9a2432f63e182ed7"
+        },
+        {
+          "path": "games/celeste/_framework/System.Private.Xml.e7rqvz79y9.dll",
+          "size": 3096064,
+          "sha256": "c6584eb916136aaaf6fdf87df068311bed1b903f8043c053d4839b438bbff10a"
+        },
+        {
+          "path": "games/celeste/_framework/System.Private.Xml.Linq.pa4nlusgn7.dll",
+          "size": 143872,
+          "sha256": "81a2a683563b2fc53b7143449f817f9889dd0ac91d69386797defbc1112c7205"
+        },
+        {
+          "path": "games/celeste/_framework/System.Reflection.1d7lincemt.dll",
+          "size": 6144,
+          "sha256": "85660733401015ec76a6ac1580a6172cd39a5a0bd8df475bee0d3e8f42e6700b"
+        },
+        {
+          "path": "games/celeste/_framework/System.Reflection.DispatchProxy.x4ds0p8y53.dll",
+          "size": 28160,
+          "sha256": "81358c9d16ac41a90b1e5458fbc700b23580a744f1b1f8252d28e7304eced7be"
+        },
+        {
+          "path": "games/celeste/_framework/System.Reflection.Emit.ILGeneration.mcexe6xvat.dll",
+          "size": 5632,
+          "sha256": "1ac3f82b9a6b7f8aed169d7ef621ed898dfd200c7e6a46f823ba123a4c1ba4c2"
+        },
+        {
+          "path": "games/celeste/_framework/System.Reflection.Emit.jl0namz9da.dll",
+          "size": 122880,
+          "sha256": "c734ffcc059278b35059e54d187bdf2faa58d1e0021d9c0b455ee2ace1789d40"
+        },
+        {
+          "path": "games/celeste/_framework/System.Reflection.Emit.Lightweight.3mb5hqxky4.dll",
+          "size": 5632,
+          "sha256": "f5ccd3ec2b1e4101df87ce80b7adfa36fea3d2182bef503f0bfb886ddbfccc5d"
+        },
+        {
+          "path": "games/celeste/_framework/System.Reflection.Extensions.524k3hrhuu.dll",
+          "size": 5120,
+          "sha256": "73f740702606be1d8f47821b6b94949dbcef091fa9ef43624432186f47ed490f"
+        },
+        {
+          "path": "games/celeste/_framework/System.Reflection.Metadata.rfp4y37e0g.dll",
+          "size": 493568,
+          "sha256": "c797ab43b3de875350197abcd289474b0eb4c18f9f96d4bda01d1eaa5ef6fb6e"
+        },
+        {
+          "path": "games/celeste/_framework/System.Reflection.Primitives.6yzhneyiqs.dll",
+          "size": 5632,
+          "sha256": "c220762104ef9f47db3470b0cdca6a017d49a5daf302782bc214978d1e90d680"
+        },
+        {
+          "path": "games/celeste/_framework/System.Reflection.TypeExtensions.iljtujiymk.dll",
+          "size": 14336,
+          "sha256": "76b2e9cd7a27e8722ecee8198723f6a7523789baaa234a884179e6b047acfbf1"
+        },
+        {
+          "path": "games/celeste/_framework/System.Resources.Reader.s8855stqc6.dll",
+          "size": 5120,
+          "sha256": "04e23665643857afbb99eaaf29ac86029a2a70fea344071c45a570c6663c4b95"
+        },
+        {
+          "path": "games/celeste/_framework/System.Resources.ResourceManager.fapl3x35g4.dll",
+          "size": 5632,
+          "sha256": "b915e0ea84c34ecad161f3fefa0531175b8cc876162aa2beda4e0db3b8f12304"
+        },
+        {
+          "path": "games/celeste/_framework/System.Resources.Writer.v1ubfu5jwp.dll",
+          "size": 16896,
+          "sha256": "e32366bdf5f51db76640025be2fc3de214f5cf475952a0ece4a7b470258c03ae"
+        },
+        {
+          "path": "games/celeste/_framework/System.Runtime.CompilerServices.Unsafe.o53cwc19zw.dll",
+          "size": 5120,
+          "sha256": "044581ae459b3d1cbc196741312906c77ead9d63e90efbb08ae7c5c088535984"
+        },
+        {
+          "path": "games/celeste/_framework/System.Runtime.CompilerServices.VisualC.gi6gmq3phq.dll",
+          "size": 7168,
+          "sha256": "088d018ab36033dcea7b483ce03156ec2fea25cf0d4c4614a74187ac64849674"
+        },
+        {
+          "path": "games/celeste/_framework/System.Runtime.Extensions.825d6hq8et.dll",
+          "size": 7680,
+          "sha256": "e0a4a30ba0ce0eda39bae401b10e53453bb2335a400c96086776229cacf6faef"
+        },
+        {
+          "path": "games/celeste/_framework/System.Runtime.Handles.hd237vho3v.dll",
+          "size": 5632,
+          "sha256": "c581246ee9535cf53edcdaf3d8ae340ee6831f20172a4f1451dfab33e4e8a009"
+        },
+        {
+          "path": "games/celeste/_framework/System.Runtime.ht62veqyr9.dll",
+          "size": 34816,
+          "sha256": "fbd99350966b4956df603758ecb7741876da413d1aab41ffa513a7b14c1e8c7e"
+        },
+        {
+          "path": "games/celeste/_framework/System.Runtime.InteropServices.hqk4xx6hw4.dll",
+          "size": 54784,
+          "sha256": "f9c63c35f0d74cb6349a6916deef3bc29d96347b9d630d30638dc4fb7b9619ce"
+        },
+        {
+          "path": "games/celeste/_framework/System.Runtime.InteropServices.JavaScript.4j6xqfjk02.dll",
+          "size": 98304,
+          "sha256": "50c514d488ea2ca44ea02109dacc037e2c7d74b4f5a88077da5bb53767f6c800"
+        },
+        {
+          "path": "games/celeste/_framework/System.Runtime.InteropServices.RuntimeInformation.44463mt9pb.dll",
+          "size": 5632,
+          "sha256": "5465653d269a0b9d625a6a8d94ee52e5ba755808513bbd1580e82ac815669a4f"
+        },
+        {
+          "path": "games/celeste/_framework/System.Runtime.Intrinsics.4odt2z0tu5.dll",
+          "size": 7680,
+          "sha256": "74d89b42bdfe861b231f545613576c9d86012528af0ee4b4fabfba3355b7100f"
+        },
+        {
+          "path": "games/celeste/_framework/System.Runtime.Loader.hogrxjvbfg.dll",
+          "size": 5632,
+          "sha256": "312a3a2de8364a0171cd7182e9d791da04437ec6902c4be2d806a7e6896a34ff"
+        },
+        {
+          "path": "games/celeste/_framework/System.Runtime.Numerics.ive6xb1afi.dll",
+          "size": 135168,
+          "sha256": "ceed3b18900141c12b3fec7729c0b43774a419e715bcd1a8e5990484ea394b07"
+        },
+        {
+          "path": "games/celeste/_framework/System.Runtime.Serialization.Formatters.kfsibbqmqc.dll",
+          "size": 55808,
+          "sha256": "908838970bf128e2ddebaa68458c0e4b09562a0bb7505b27876f923a8fe2557d"
+        },
+        {
+          "path": "games/celeste/_framework/System.Runtime.Serialization.Json.rvyub7gqoo.dll",
+          "size": 5632,
+          "sha256": "e90cea98b31befb09f2320cb35393b64be58384ce9f009e963e46a6971bc5bc0"
+        },
+        {
+          "path": "games/celeste/_framework/System.Runtime.Serialization.Primitives.4k93r4m3ju.dll",
+          "size": 13312,
+          "sha256": "dc01be7eecb6b8badf778299e3c9a596887611065093a2adef40ec3cad6a0d74"
+        },
+        {
+          "path": "games/celeste/_framework/System.Runtime.Serialization.Xml.6f9mn5yoen.dll",
+          "size": 6656,
+          "sha256": "ce5b0d813e152dd5ca0912a9a1176b6fd21867e7c1d0cd8b58ab2d25a191907d"
+        },
+        {
+          "path": "games/celeste/_framework/System.Runtime.Serialization.zp4iyyk0l8.dll",
+          "size": 7168,
+          "sha256": "6752b035439eceb922b7a9d261ac264a5304e8a3d45afd59210d7a2f438d2473"
+        },
+        {
+          "path": "games/celeste/_framework/System.Security.AccessControl.ljxeoxty36.dll",
+          "size": 48128,
+          "sha256": "afd2dadd8370d4fce152d611c160417a1fea215fb08352c332c9cf5a0920476f"
+        },
+        {
+          "path": "games/celeste/_framework/System.Security.Claims.39qgvgr1ic.dll",
+          "size": 45056,
+          "sha256": "1968088dc15b1569ff39d5f2405484eeb6f167295cfd4887fc4eaf04acfe99ea"
+        },
+        {
+          "path": "games/celeste/_framework/System.Security.Cryptography.34046axpng.dll",
+          "size": 642560,
+          "sha256": "6da83c3613c2389cd6f2023ad551f1105809dc509db52402247598ad56dd9767"
+        },
+        {
+          "path": "games/celeste/_framework/System.Security.Cryptography.Algorithms.urh9nebx6l.dll",
+          "size": 7168,
+          "sha256": "3a211fbf155db08c73f770cff9bf3e6d600ba2c19759686595f40661507271e6"
+        },
+        {
+          "path": "games/celeste/_framework/System.Security.Cryptography.Cng.7vju417tzv.dll",
+          "size": 6144,
+          "sha256": "ed67831e5586b637e4c6412983c1100dcb57e3280047444961547bbd35d753ce"
+        },
+        {
+          "path": "games/celeste/_framework/System.Security.Cryptography.Csp.s088tu4qiw.dll",
+          "size": 6144,
+          "sha256": "9c0fddab1a919cb53a653938ab1f82cd4e5bedd4fd368c76d64dd42ccfad2265"
+        },
+        {
+          "path": "games/celeste/_framework/System.Security.Cryptography.Encoding.vu4b6ctfi7.dll",
+          "size": 5632,
+          "sha256": "a90cb64de9299e25c60ccdea3035535de9ce7edd506b1db214e4cbbaab2b5c1a"
+        },
+        {
+          "path": "games/celeste/_framework/System.Security.Cryptography.OpenSsl.absu8fmv3l.dll",
+          "size": 5632,
+          "sha256": "d6ae8e753101e1cc42f69a422dfc85121db83ed0c6e8e18815db314ca47e8d60"
+        },
+        {
+          "path": "games/celeste/_framework/System.Security.Cryptography.Primitives.4p2j2ycw9l.dll",
+          "size": 5632,
+          "sha256": "685e84e840616ff16fb074ebc6262473961f559d70b7895773d6441801be3ac1"
+        },
+        {
+          "path": "games/celeste/_framework/System.Security.Cryptography.X509Certificates.nl90dary7b.dll",
+          "size": 7168,
+          "sha256": "650a4a749351a27e940fd4bc093a147d0d799271a50e4676766781567d4f8740"
+        },
+        {
+          "path": "games/celeste/_framework/System.Security.Permissions.mqq9smydvr.dll",
+          "size": 117552,
+          "sha256": "9e03230bc3d02f9c04242e14b96146bf3fbadd697a7c833a3a22cd37fcdefd37"
+        },
+        {
+          "path": "games/celeste/_framework/System.Security.Principal.9jmwtdezzf.dll",
+          "size": 5120,
+          "sha256": "eb9452dc3c35924ff483cdd57709f9e027de3d2b228304307314fdebfb4f52ff"
+        },
+        {
+          "path": "games/celeste/_framework/System.Security.Principal.Windows.yfq49p3dvu.dll",
+          "size": 27648,
+          "sha256": "22847ef5d6fb4d75888e0213588b0bb8140b88fb868cd4d75622105e74de2f0e"
+        },
+        {
+          "path": "games/celeste/_framework/System.Security.SecureString.yhwpdo609q.dll",
+          "size": 5632,
+          "sha256": "3aa2350f2d45038be07fe690c12323b3b12618eabf6ed3bee7b18263b5c1f9eb"
+        },
+        {
+          "path": "games/celeste/_framework/System.Security.w4fgh6uky4.dll",
+          "size": 8192,
+          "sha256": "a019727cbbf77a7870d5c80d844f765f681e97f1a41dec67a88cac25a29d4f16"
+        },
+        {
+          "path": "games/celeste/_framework/System.ServiceModel.Web.qm78iffip7.dll",
+          "size": 6656,
+          "sha256": "a2367a42cc6db8b13a9a6957ef6d1c645fab457df5586b32e269d39832358397"
+        },
+        {
+          "path": "games/celeste/_framework/System.ServiceProcess.wfis5ba1lv.dll",
+          "size": 5632,
+          "sha256": "5c5ddf7edc350e361b459dbc19f2dfbccbf2b10b4281781e77a4906c79c34896"
+        },
+        {
+          "path": "games/celeste/_framework/System.Text.Encoding.9lg1dp3ud7.dll",
+          "size": 5632,
+          "sha256": "c314b693a6055747c763af1e60cbc1824567d25840df78bf32efdd7a3fcee62c"
+        },
+        {
+          "path": "games/celeste/_framework/System.Text.Encoding.CodePages.hy0uk0kllk.dll",
+          "size": 732672,
+          "sha256": "a78b2c976af7a083b1d3dc13ec36ef50fed8af6a36353b7687e617d6daa46456"
+        },
+        {
+          "path": "games/celeste/_framework/System.Text.Encoding.Extensions.9j2696qi0d.dll",
+          "size": 5632,
+          "sha256": "ab0cb9703f9aa59fc3633b68ce4691c0dbfcc40fc7b7ee0337f8b80db7e8f284"
+        },
+        {
+          "path": "games/celeste/_framework/System.Text.Encodings.Web.8lxnec1x6g.dll",
+          "size": 55808,
+          "sha256": "34283d10078c61c183154e706202355faa017ececa3e17b4dc35acb9d5ec1659"
+        },
+        {
+          "path": "games/celeste/_framework/System.Text.Json.l1w2wkwb93.dll",
+          "size": 638976,
+          "sha256": "b9be5efb5e9793355043cb891b7a052c2dd0edc6cea03b72af273f573d8041b3"
+        },
+        {
+          "path": "games/celeste/_framework/System.Text.RegularExpressions.d2aac5nyck.dll",
+          "size": 374272,
+          "sha256": "8bfe1436e31816bdeb5e22f8091b9589555b1f26b5449cf2086181b6f76bec2d"
+        },
+        {
+          "path": "games/celeste/_framework/System.Threading.AccessControl.inohvxbndc.dll",
+          "size": 23552,
+          "sha256": "0eaad0e66cab10f62b510a7753a9938c1a65a81c23e12153b48262ceb78a93f8"
+        },
+        {
+          "path": "games/celeste/_framework/System.Threading.ao1mlyluko.dll",
+          "size": 34816,
+          "sha256": "06814010c0136e51c1cf780caac190f076869d6f3a29dc59becf704678cb1cb2"
+        },
+        {
+          "path": "games/celeste/_framework/System.Threading.Channels.pgoblfnh9i.dll",
+          "size": 56320,
+          "sha256": "99d10f1d325e596262e0136600dde58a71cabb698207448187b3d726159ddb36"
+        },
+        {
+          "path": "games/celeste/_framework/System.Threading.Overlapped.gv30rui37l.dll",
+          "size": 5632,
+          "sha256": "64d9c7c1394ed5f39eeeffa800cfb508c344f3283343a985cb574346a4940130"
+        },
+        {
+          "path": "games/celeste/_framework/System.Threading.Tasks.Dataflow.2lvg3cjp8z.dll",
+          "size": 175616,
+          "sha256": "e6069f72f5394b6b770cde9aaeddbcd8ea99525195aef1bcd81ca96c2ac81ccc"
+        },
+        {
+          "path": "games/celeste/_framework/System.Threading.Tasks.Extensions.ot28pb0qan.dll",
+          "size": 5632,
+          "sha256": "4c05c4a58d123e047118f3aad125edb3b6f771d868969b03b43ddde86236f955"
+        },
+        {
+          "path": "games/celeste/_framework/System.Threading.Tasks.Parallel.ol5lk618o9.dll",
+          "size": 51200,
+          "sha256": "9c8b1cdbf9a6ed80463b52fe94b49d4f19d6d48b81780b48178f96916a8c1f87"
+        },
+        {
+          "path": "games/celeste/_framework/System.Threading.Tasks.supvkprl38.dll",
+          "size": 6656,
+          "sha256": "5ce389581c78ce46be1375195c6c8ab1ceafc70d05b12de20501a21ba20c50b8"
+        },
+        {
+          "path": "games/celeste/_framework/System.Threading.Thread.bfi4f0qq9q.dll",
+          "size": 5632,
+          "sha256": "b93aa1b2c1033600bb02d78e5795018e96c118cf2330b963b731096488c22b29"
+        },
+        {
+          "path": "games/celeste/_framework/System.Threading.ThreadPool.gcql2sbd7j.dll",
+          "size": 5632,
+          "sha256": "6065c1f0978dbe9a84c6dc2406945624753f57ef98b70bb3d458697c3d395039"
+        },
+        {
+          "path": "games/celeste/_framework/System.Threading.Timer.04lynnasg7.dll",
+          "size": 5120,
+          "sha256": "6072dc05c53a9c654cb968ab85a33c48b06654c2a93b74185fc3aab96c1afd9a"
+        },
+        {
+          "path": "games/celeste/_framework/System.Transactions.Local.piuslsihv8.dll",
+          "size": 165888,
+          "sha256": "7ff106a802cd6e85eeca0c28093ef471f35f24c54ecbe5b450cc42d85a5d85ad"
+        },
+        {
+          "path": "games/celeste/_framework/System.Transactions.wjf1nmc05a.dll",
+          "size": 6656,
+          "sha256": "04ac85cca0fd3075aee915dfb49ac9503b01ed3809a494a51c8d9d8f5a2d2dbb"
+        },
+        {
+          "path": "games/celeste/_framework/System.ValueTuple.hsssdbip0q.dll",
+          "size": 5632,
+          "sha256": "3fe60d29855237248107c621844bf02fe0840290645c0f4723850f0f7df2866c"
+        },
+        {
+          "path": "games/celeste/_framework/System.Web.HttpUtility.vesfxw47t0.dll",
+          "size": 19968,
+          "sha256": "977e1a854f38be0725af972db952b1017670646487c9efc86f77c2c8260c9636"
+        },
+        {
+          "path": "games/celeste/_framework/System.Web.m4cldiuunn.dll",
+          "size": 4608,
+          "sha256": "a645de4d4d23d33a6a132f1f5c58431bd81e6cc5742062b1b2fc213d060b29e5"
+        },
+        {
+          "path": "games/celeste/_framework/System.Windows.Extensions.njtedi05bp.dll",
+          "size": 28968,
+          "sha256": "ed7d129efc4de509ac98f028754a679f8321548ed238cbd39a8cf85c0fb6535d"
+        },
+        {
+          "path": "games/celeste/_framework/System.Windows.wql558q9uj.dll",
+          "size": 5632,
+          "sha256": "58220beffeb161e20acb16084ba84dc38b16a78ca3c7f43564558698bfcaa3eb"
+        },
+        {
+          "path": "games/celeste/_framework/System.Xml.Linq.aq051b8tym.dll",
+          "size": 5632,
+          "sha256": "f2ffe1d220d0a3ec26306f364041a674dcaefd92280c407ae43d98117c6f8016"
+        },
+        {
+          "path": "games/celeste/_framework/System.Xml.ReaderWriter.139oq3z9po.dll",
+          "size": 11776,
+          "sha256": "0306fc5ec116b88add82aebbb5a829b684369e1fdc70c05ccea5e34329454e91"
+        },
+        {
+          "path": "games/celeste/_framework/System.Xml.Serialization.nh0fn6k1lj.dll",
+          "size": 6144,
+          "sha256": "3b7fe41b1dc5ccb305f27c281f6fb7b5527dcef6bff17706a7945359216ef2f3"
+        },
+        {
+          "path": "games/celeste/_framework/System.Xml.XDocument.heiyjmfb61.dll",
+          "size": 5632,
+          "sha256": "a94c5291dd1c49cf5451ead35487e61a86cdc40ca20ac588388660072a582e0a"
+        },
+        {
+          "path": "games/celeste/_framework/System.Xml.xf18cpcjdc.dll",
+          "size": 12800,
+          "sha256": "b336fc0e1954a92fa7eb20e3549adcaaef5a5a7110d271fa1f17b2ec4e27bca0"
+        },
+        {
+          "path": "games/celeste/_framework/System.Xml.XmlDocument.5qpivw1no1.dll",
+          "size": 5632,
+          "sha256": "bd21cf8cecbc2a745122e69d3e6fbfe566b83e4fea04a3e27b65594d1902a8d2"
+        },
+        {
+          "path": "games/celeste/_framework/System.Xml.XmlSerializer.4frh8uemtb.dll",
+          "size": 7680,
+          "sha256": "f0bab1389c5ddcaa9a9108e9b6a88cd529304ab1a48285e8778550bea7694bbe"
+        },
+        {
+          "path": "games/celeste/_framework/System.Xml.XPath.aqhettx5q6.dll",
+          "size": 5632,
+          "sha256": "4272e03c17e1716451546c0c1cacd1d65ebe2b06f9524197f9371095fa3385bd"
+        },
+        {
+          "path": "games/celeste/_framework/System.Xml.XPath.XDocument.6t1sd04uri.dll",
+          "size": 6144,
+          "sha256": "2ae53bdcff4b1ef242eff6dfdcbb2d1342b732ea4fe10bb27a9e5f69ba343e70"
+        },
+        {
+          "path": "games/celeste/_framework/WindowsBase.fnezy6om57.dll",
+          "size": 5632,
+          "sha256": "eb6ec400c864a85b2b04c2cf030307874f1a5a0b797c3943abc121c943504260"
+        },
+        {
+          "path": "games/celeste/_framework/YamlDotNet.ke5e9gdd1g.dll",
+          "size": 292352,
+          "sha256": "24f416916bfdd9b8c61b36e59de94a3fd4480c729b3bae851eabf9f8b5478dde"
+        },
+        {
+          "path": "games/celeste/_headers",
+          "size": 218,
+          "sha256": "32d437590a97a896176fd68b77ed5b769180f5b10eda7512b7454edaedc8cba5"
+        },
+        {
+          "path": "games/celeste/app.webp",
+          "size": 772,
+          "sha256": "50e6512b61d52201138638c030e215eedb6f39846722b6828f6ef55e9c9769c0"
+        },
+        {
+          "path": "games/celeste/assets/epoxy-Cjynsanz.wasm",
+          "size": 1231590,
+          "sha256": "279e4f9237b354e5e3e2d3390411148e2f08a65a7e6394a62b0741160df5cbfa"
+        },
+        {
+          "path": "games/celeste/assets/index-C4OZP-O4.css",
+          "size": 6193,
+          "sha256": "d7664ab00dc77e9a49753906f30c9b7f8c02c1701c8361fdd7c5a0f34adf1241"
+        },
+        {
+          "path": "games/celeste/assets/index-LGKSlTCs.js",
+          "size": 388971,
+          "sha256": "d21fdce17d2514777a7d95fe9c970c1a4613fc6530479e44084c0791f942fc84"
+        },
+        {
+          "path": "games/celeste/assets/xxh64.worker-h-Uzlk9U.js",
+          "size": 20370,
+          "sha256": "162e29841df442460d5a2ccf1eb3cf62645ca3308914ccde0fdb26b1cd6cd3d0"
+        },
+        {
+          "path": "games/celeste/fonts/body/AdwaitaSans-Italic.ttf",
+          "size": 910352,
+          "sha256": "aded071110ac6cc7974acc5f40fe4ea63cd97b90b6c3a5f78d4128605036608b"
+        },
+        {
+          "path": "games/celeste/fonts/body/AdwaitaSans-Italic.woff",
+          "size": 473360,
+          "sha256": "8d4b31592e0d467d24dec40921a1f852ac9f847a9f7f9de33a676453e2c52313"
+        },
+        {
+          "path": "games/celeste/fonts/body/AdwaitaSans-Italic.woff2",
+          "size": 387412,
+          "sha256": "4d9943e3e2194fc9f363ef120cfae1beba0ad8ccbb24aa826e17c6f62a35fff3"
+        },
+        {
+          "path": "games/celeste/fonts/body/AdwaitaSans-Regular.ttf",
+          "size": 879796,
+          "sha256": "d94136ff20642df4b0bafb2a84ae5e563709cced55fa2d68e45ea94e2c06797a"
+        },
+        {
+          "path": "games/celeste/fonts/body/AdwaitaSans-Regular.woff",
+          "size": 432164,
+          "sha256": "5b0c706aea415213aa584391fcf16d4ca117b2771ba61859b5be2fc9ebc11fa4"
+        },
+        {
+          "path": "games/celeste/fonts/body/AdwaitaSans-Regular.woff2",
+          "size": 351472,
+          "sha256": "fd7a2c8cf1fd68ccd818d2990594badc14d4acdc524cacb23072bde1bd36763b"
+        },
+        {
+          "path": "games/celeste/fonts/display/Renogare.woff2",
+          "size": 21552,
+          "sha256": "b81f4ea6892a7095e5fcde2a2c9373194417088966719fbb8d9eba9bb7bc9089"
+        },
+        {
+          "path": "games/celeste/fonts/mono/AdwaitaMono-Bold.ttf",
+          "size": 1391492,
+          "sha256": "57b6a6d57a3fa3f3d60e54c08d0a1f3659ab65d455b58cfa4bbc67fca88dca60"
+        },
+        {
+          "path": "games/celeste/fonts/mono/AdwaitaMono-Bold.woff",
+          "size": 536304,
+          "sha256": "009707054ab2645a1fe44ac5cd88c23b3fd066d75f07569b85a4cdf8c556f95d"
+        },
+        {
+          "path": "games/celeste/fonts/mono/AdwaitaMono-Bold.woff2",
+          "size": 355136,
+          "sha256": "e27afedc75fd40e5a4dcf2a673d087e9f10cdf494affdbeb76fe1c8247558317"
+        },
+        {
+          "path": "games/celeste/fonts/mono/AdwaitaMono-BoldItalic.ttf",
+          "size": 1449008,
+          "sha256": "f5681f95b0b275a109a4dadafad65310432e5f5d16ceaa09bb30042283bdaf33"
+        },
+        {
+          "path": "games/celeste/fonts/mono/AdwaitaMono-BoldItalic.woff",
+          "size": 590940,
+          "sha256": "55f9577a2fb2b0a9e7cb85c772ce20490ced598f1b8b57796dfc7e79b7b502f5"
+        },
+        {
+          "path": "games/celeste/fonts/mono/AdwaitaMono-BoldItalic.woff2",
+          "size": 393712,
+          "sha256": "643ba0c9b25f4fdfdceb1d9eb3b761a25b2773363b570f452ff3778c71b07d86"
+        },
+        {
+          "path": "games/celeste/fonts/mono/AdwaitaMono-Italic.ttf",
+          "size": 1444108,
+          "sha256": "eed6bedcef6cd14a35f0cb8169695919e0a90f07f6b98b36d784fb6f4eeb7bad"
+        },
+        {
+          "path": "games/celeste/fonts/mono/AdwaitaMono-Italic.woff",
+          "size": 588616,
+          "sha256": "c18f45f03d21827764a9c15e4808e1bffb820f58481b338f75b955948074db4a"
+        },
+        {
+          "path": "games/celeste/fonts/mono/AdwaitaMono-Italic.woff2",
+          "size": 392436,
+          "sha256": "0bad4597cad2de22ce76e75f17c92eb3208c387f8a5cbf1701ff980dafe015a8"
+        },
+        {
+          "path": "games/celeste/fonts/mono/AdwaitaMono-Regular.ttf",
+          "size": 1394892,
+          "sha256": "5e27ea728c37731b1deebb754af25c5cd953e5df4d19c87f95e2a8783e765dcc"
+        },
+        {
+          "path": "games/celeste/fonts/mono/AdwaitaMono-Regular.woff",
+          "size": 537404,
+          "sha256": "b8595b58f0f2df25a3c9690d82b627b868b8a8b25c60fb89f0760df5c74bdbf2"
+        },
+        {
+          "path": "games/celeste/fonts/mono/AdwaitaMono-Regular.woff2",
+          "size": 355820,
+          "sha256": "bebeabb605a2f7e6254d0477a5c29a4b34a17134f057e86b1bc110124359c66b"
+        },
+        {
+          "path": "games/celeste/index.html",
+          "size": 903,
+          "sha256": "199dcc83c77c192abfa4a6addbd1625c5eaf4869f05236486bb69de6fe50f211"
+        },
+        {
+          "path": "games/celeste/installed.json",
+          "size": 25068,
+          "sha256": "1112efca5c99c1b0e5aaf913b7dedca8e689a6e3696eb664401b2d1a0d45ce3b"
+        },
+        {
+          "path": "games/celeste/loader_gradient.webp",
+          "size": 91094,
+          "sha256": "5df852b857702fc86b9c308d86122d93630368463b1be111b7bb17fc5620baec"
+        },
+        {
+          "path": "games/celeste/resources.json",
+          "size": 236,
+          "sha256": "4c0972c567d6aa1acae7c6c73e282272d428fe7e026061c4c62f7f5b3f7f3ab1"
+        },
+        {
+          "path": "games/celeste/robots.txt",
+          "size": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "path": "games/celeste/splash.webp",
+          "size": 122636,
+          "sha256": "e8f3203c06354276846fe14d6f059d8e6c6dd11104539771ddf4d446eed96ac7"
+        },
+        {
+          "path": "games/celeste/steam-glow-inner.webp",
+          "size": 3708,
+          "sha256": "dba21494a660e186f22f01568c3565e63778c8adaa688cd753126de7b25e76b4"
+        },
+        {
+          "path": "games/celeste/steam-glow-outer.webp",
+          "size": 2078,
+          "sha256": "0b6ec216f382479459ede674fad257569f675f66e43fef22b07b5d4132cfac0e"
+        },
+        {
+          "path": "games/cloverpit/Build/CloverPit.data.part1",
+          "size": 20866662,
+          "sha256": "531e38e3a939032b99839b5ca33a9c138ea8abedc47d66f7fe02599bb0fcf0d1"
+        },
+        {
+          "path": "games/cloverpit/Build/CloverPit.data.part2",
+          "size": 20866662,
+          "sha256": "588c6a1291c22e7ffc2359500b910727e4d2e8a65dc07a0bfbc5f535e2d3bd0b"
+        },
+        {
+          "path": "games/cloverpit/Build/CloverPit.data.part3",
+          "size": 4268778,
+          "sha256": "ead8afe6d26b639f006b9a1b44764db4a018408a032d85c14457c1deb4f0138f"
+        },
+        {
+          "path": "games/cloverpit/Build/CloverPit.framework.js",
+          "size": 451844,
+          "sha256": "7b2815112e65ecedc549b037997b28d2a6b3f4601e13db4e5312a212ed3bb62d"
+        },
+        {
+          "path": "games/cloverpit/Build/CloverPit.loader.js",
+          "size": 26982,
+          "sha256": "adf7d919da7667ad54a601e208c991fc24b85429d680f1cc269f4d88abbd3f38"
+        },
+        {
+          "path": "games/cloverpit/Build/CloverPit.wasm.part1",
+          "size": 20866662,
+          "sha256": "0f1e0af842ddb5a18bb728c0530254ea9c650062d48656cbecc361fc3add8cdb"
+        },
+        {
+          "path": "games/cloverpit/Build/CloverPit.wasm.part2",
+          "size": 20866662,
+          "sha256": "0d1216183bc728a38dc6cfebedab5123b6378e38b02d582ea64d4b2368418c61"
+        },
+        {
+          "path": "games/cloverpit/Build/CloverPit.wasm.part3",
+          "size": 3444922,
+          "sha256": "3ea4d82aeaa74de0686cca32f250a5525e04d562e96608432e12dac23407404e"
+        },
+        {
+          "path": "games/cloverpit/index.html",
+          "size": 5649,
+          "sha256": "473d67d5c272ffe3f7c652d4788354a9142761a9c8360549138c8b34956b5c81"
+        },
+        {
+          "path": "games/cloverpit/installed.json",
+          "size": 1874,
+          "sha256": "f9a0b18165016bc0b14bbeb4aedc1432f18e55bdaaa90dcb274f766fab7b1ebb"
+        },
+        {
+          "path": "games/cloverpit/TemplateData/favicon.ico",
+          "size": 2305,
+          "sha256": "9c13beb90ee8f70580d52a21d5233970d1c89e71e4a34a462c22610941c3c77f"
+        },
+        {
+          "path": "games/cloverpit/TemplateData/icons/unity-logo-dark.png",
+          "size": 5615,
+          "sha256": "2a17a891a3b95af68c081f18842ac29b562a383caf70fdd29f7cdfd8b372c936"
+        },
+        {
+          "path": "games/cloverpit/TemplateData/icons/unity-logo-light.png",
+          "size": 5589,
+          "sha256": "1f99c24a7017ee876ce7c000b69b334a778dd3f6d79262a114143332847ed5b5"
+        },
+        {
+          "path": "games/cloverpit/TemplateData/progress-bar-empty-dark.png",
+          "size": 96,
+          "sha256": "bbee7131afe8a3365906240d89184dc86234c119467f390bc4bc6802328fdb4d"
+        },
+        {
+          "path": "games/cloverpit/TemplateData/progress-bar-empty-light.png",
+          "size": 109,
+          "sha256": "143696c060ad43d6c30f19ff5f49000927a139a2a1e4c9f45fafaa2b90d7d2be"
+        },
+        {
+          "path": "games/cloverpit/TemplateData/progress-bar-full-dark.png",
+          "size": 74,
+          "sha256": "3306a6244dcb3926fca38a28e3ced589df8ff1beed955eb17c0bbf01c918bc62"
+        },
+        {
+          "path": "games/cloverpit/TemplateData/progress-bar-full-light.png",
+          "size": 84,
+          "sha256": "12395ea785480c5cdf12fade6e6cbf49666d5bb1cef7240c113dbcba6bdc5c87"
+        },
+        {
+          "path": "games/cloverpit/TemplateData/style.css",
+          "size": 1284,
+          "sha256": "8003fe948e59a53838c8fb9cb5e5f077c49c36e76ff9677baec1e82fe7846c9a"
+        },
+        {
+          "path": "games/cloverpit/TemplateData/unity-logo-dark.png",
+          "size": 3042,
+          "sha256": "c1b72d26c096487dabc948b54bc203f8dac7ed4e3f5733918798e858acb4b159"
+        },
+        {
+          "path": "games/cloverpit/TemplateData/unity-logo-light.png",
+          "size": 3077,
+          "sha256": "002990aea0d946833cadc1519d5b7e50a4570bd537a0517dd79a59d3eec84da7"
+        },
+        {
+          "path": "games/cloverpit/TemplateData/webmemd-icon.png",
+          "size": 1670,
+          "sha256": "c56f5494640cedda273aad38d58e6ab9da625d5b3f4d875c0ff92c6192a569c2"
+        },
+        {
+          "path": "games/hollow-knight/Build/hk.data.part1",
+          "size": 20866662,
+          "sha256": "d8bd64a8bd6d2ecbc43d05c84c802ad33af0f3d212559fd8fcb62d3102b43906"
+        },
+        {
+          "path": "games/hollow-knight/Build/hk.data.part10",
+          "size": 20866662,
+          "sha256": "789512b7cc82d404c6d394e5600ea337209a40fba13dd43ac705887326358a7a"
+        },
+        {
+          "path": "games/hollow-knight/Build/hk.data.part11",
+          "size": 20866662,
+          "sha256": "164051e8f2b88aff84dbd1dedea60bf4537cd945cf957c3411bd078ddc8f798b"
+        },
+        {
+          "path": "games/hollow-knight/Build/hk.data.part12",
+          "size": 20866662,
+          "sha256": "fd613c8183c934c63a9f647030e98f4673812a5dc9e4bde710d62144d557d592"
+        },
+        {
+          "path": "games/hollow-knight/Build/hk.data.part13",
+          "size": 20866662,
+          "sha256": "709ec9524a8ee109582219279d0b1726e742b926a40447e9b2a64db6aa775783"
+        },
+        {
+          "path": "games/hollow-knight/Build/hk.data.part14",
+          "size": 20866662,
+          "sha256": "9b05fe07028ebcc9ed45f042d99e7fc76adc01df49ef9a25db8483e68c766556"
+        },
+        {
+          "path": "games/hollow-knight/Build/hk.data.part15",
+          "size": 20866662,
+          "sha256": "65d2408a927d5a6ef0db28d99604c09d52e44ec0ed04be9d1ab8181e4dae67b4"
+        },
+        {
+          "path": "games/hollow-knight/Build/hk.data.part16",
+          "size": 20866662,
+          "sha256": "47026452f1940a80a930399d3c80e7e2825a8e79533cd0643ba73d4e06df8722"
+        },
+        {
+          "path": "games/hollow-knight/Build/hk.data.part17",
+          "size": 20866662,
+          "sha256": "4ae25b45070be4495342fa6de085fae6426c0354043aa78e50afe78e52f0d81f"
+        },
+        {
+          "path": "games/hollow-knight/Build/hk.data.part18",
+          "size": 20866662,
+          "sha256": "d33fda238427743aeace7f274db439f178975601b1cd31d4fdca6ea02c8db289"
+        },
+        {
+          "path": "games/hollow-knight/Build/hk.data.part19",
+          "size": 20866662,
+          "sha256": "6be3e61937ecf92e60900a8a01c7a6d87632ec647891bf7a1217b05008e8ed89"
+        },
+        {
+          "path": "games/hollow-knight/Build/hk.data.part2",
+          "size": 20866662,
+          "sha256": "881f466fe765527f25734ab19868a2dc5e086560a8cf80cbc6cb1a10b123404d"
+        },
+        {
+          "path": "games/hollow-knight/Build/hk.data.part20",
+          "size": 20866662,
+          "sha256": "5947e65a513d5eecba426e67f2a94f952ff97cdc94251190c59bf4d2335b0b37"
+        },
+        {
+          "path": "games/hollow-knight/Build/hk.data.part21",
+          "size": 20866662,
+          "sha256": "406feb592bf74256f3b7f1d693c244942d4ce6778bd5dab10a305da1ca5c946e"
+        },
+        {
+          "path": "games/hollow-knight/Build/hk.data.part22",
+          "size": 20866662,
+          "sha256": "ef88df7c1daa853980c0d9446976295804edc7624a9df7da8ef3ecea5e74ee97"
+        },
+        {
+          "path": "games/hollow-knight/Build/hk.data.part23",
+          "size": 20866662,
+          "sha256": "cb80630edcf7b817ef18896d2a56882590f63fc593a7f56374d338fbec4c575c"
+        },
+        {
+          "path": "games/hollow-knight/Build/hk.data.part24",
+          "size": 20866662,
+          "sha256": "0614c45adb2272dab45da23f9b9615bf3b99f3a6b6f6df09a2e38a1ada3528a9"
+        },
+        {
+          "path": "games/hollow-knight/Build/hk.data.part25",
+          "size": 20866662,
+          "sha256": "12e2ced8000fd17cf75ec0c6e508cbf4764533da2e5ffbe08061d0ad7af037d5"
+        },
+        {
+          "path": "games/hollow-knight/Build/hk.data.part26",
+          "size": 20866662,
+          "sha256": "770c381527edbb3659c69f72a32beadd23f863bdc8df40c47829ac513de61520"
+        },
+        {
+          "path": "games/hollow-knight/Build/hk.data.part27",
+          "size": 20866662,
+          "sha256": "7d9806629eecb026ba5b5c9ecddc4d360ed5d92ef81d74e44312227d70a13660"
+        },
+        {
+          "path": "games/hollow-knight/Build/hk.data.part28",
+          "size": 20866662,
+          "sha256": "961a387bd0e74b129a3439afab902c839652d499e4cddb53ee13feeb8c87618f"
+        },
+        {
+          "path": "games/hollow-knight/Build/hk.data.part29",
+          "size": 20866662,
+          "sha256": "c0da453cae55394142f47651006f9cef4e0c6b5816c7264f69cf69c022e73e3c"
+        },
+        {
+          "path": "games/hollow-knight/Build/hk.data.part3",
+          "size": 20866662,
+          "sha256": "77bb5e04821e4faf6cee8ab1dfbce268b5d1caab53f8f0914fac7f20505d5122"
+        },
+        {
+          "path": "games/hollow-knight/Build/hk.data.part30",
+          "size": 20866662,
+          "sha256": "7107c00d1738d4a4ae5d71f52bde12cea092de0d21bfd8f24192e33831e5b292"
+        },
+        {
+          "path": "games/hollow-knight/Build/hk.data.part31",
+          "size": 20866662,
+          "sha256": "4f3e3a9dc6872b4058bc68cb8aa86d7d8ca1e1e83166d5dba01d84e3406e5e7f"
+        },
+        {
+          "path": "games/hollow-knight/Build/hk.data.part32",
+          "size": 20866662,
+          "sha256": "9551337711327d476ef62df552dab1f6403fdaa29dcb43940a9a23323175fe30"
+        },
+        {
+          "path": "games/hollow-knight/Build/hk.data.part33",
+          "size": 20866662,
+          "sha256": "e9387f243f4f89ca5b8c92328cf8001eaefc7d7cc6eac0953538f392fc7b6300"
+        },
+        {
+          "path": "games/hollow-knight/Build/hk.data.part34",
+          "size": 20866662,
+          "sha256": "4f6882f763f98bb92a556c3a79862f9329248e813c9cc507168f7fb07409d543"
+        },
+        {
+          "path": "games/hollow-knight/Build/hk.data.part35",
+          "size": 20866662,
+          "sha256": "3d4ab809b52804d3f2a23763da66c9681d6f3433d29cea67dc84bca247b89426"
+        },
+        {
+          "path": "games/hollow-knight/Build/hk.data.part36",
+          "size": 20866662,
+          "sha256": "d01e3c94ed29c8dce873b26e06813fced47497fa359b68a14cb5461be766c001"
+        },
+        {
+          "path": "games/hollow-knight/Build/hk.data.part37",
+          "size": 20866662,
+          "sha256": "3276bc63e77d23b4e8468c498be31331e02195bf0bb9d3db26644a1fbd82f342"
+        },
+        {
+          "path": "games/hollow-knight/Build/hk.data.part38",
+          "size": 20866662,
+          "sha256": "4737cecf0b972ea1bd4d04463da918812497be6262ee041a19e319b5a88064dd"
+        },
+        {
+          "path": "games/hollow-knight/Build/hk.data.part39",
+          "size": 20866662,
+          "sha256": "b7ee39461a09e5aee395b380afce7d45837af7980cdd05b01b0deabf72d49148"
+        },
+        {
+          "path": "games/hollow-knight/Build/hk.data.part4",
+          "size": 20866662,
+          "sha256": "0a4f0a9c71303e3450f801676e952309d43094bddaf53b944c7dfce9b09cd030"
+        },
+        {
+          "path": "games/hollow-knight/Build/hk.data.part40",
+          "size": 20866662,
+          "sha256": "e9116276c4213ae9d2a3dffb69bb6176bdc74a8428cdebd4b98c4ac7dcba8329"
+        },
+        {
+          "path": "games/hollow-knight/Build/hk.data.part41",
+          "size": 20866662,
+          "sha256": "8e443b5a19edd61569e306adcb1ebd4856920f407424b7029d5c62abe7e22cb8"
+        },
+        {
+          "path": "games/hollow-knight/Build/hk.data.part42",
+          "size": 13479747,
+          "sha256": "eead7142e3b54598f3859295408c99d7af7c1f7db3e8ed1a57b7b14df58dc572"
+        },
+        {
+          "path": "games/hollow-knight/Build/hk.data.part5",
+          "size": 20866662,
+          "sha256": "51359ec9b4a6ff7ca1aef479d5c7335e5d4adf06c9a7bc4273acd5df8ceabc9a"
+        },
+        {
+          "path": "games/hollow-knight/Build/hk.data.part6",
+          "size": 20866662,
+          "sha256": "6abcd98d5ef8893b423ee7673eeb8c55015db987902c365ac4d1feb63aee90bd"
+        },
+        {
+          "path": "games/hollow-knight/Build/hk.data.part7",
+          "size": 20866662,
+          "sha256": "235526bb0d30ca4428a88baf4ace1f325b24a6a11af29e1d3795054e167bc844"
+        },
+        {
+          "path": "games/hollow-knight/Build/hk.data.part8",
+          "size": 20866662,
+          "sha256": "1b554da4f7de8a47c90af3dc052ba900cc23b701125cc085cd9eae58c1c3ebd2"
+        },
+        {
+          "path": "games/hollow-knight/Build/hk.data.part9",
+          "size": 20866662,
+          "sha256": "7023d6ca2fd225062993acdae00f0f19d608c142bd1f99045f1ac29057a14ed5"
+        },
+        {
+          "path": "games/hollow-knight/Build/hk.framework.js",
+          "size": 445389,
+          "sha256": "3a8de626c4fd223d75c14bb3033e10760b00ebf1310ac6e80fd3f23f5b8696f8"
+        },
+        {
+          "path": "games/hollow-knight/Build/hk.loader.js",
+          "size": 7635,
+          "sha256": "5cfe6fe4ae179e61d75b756d1e864da78de4f7fa6fa6e80b2e73fbf722443a47"
+        },
+        {
+          "path": "games/hollow-knight/Build/hk.wasm.part1",
+          "size": 20866662,
+          "sha256": "646c9a80481fec048af6e5571f682a82bdc88aed614ced2f94773c9843346d1c"
+        },
+        {
+          "path": "games/hollow-knight/Build/hk.wasm.part2",
+          "size": 12270092,
+          "sha256": "a392bd0544aa7b76747aa90d22a8a0f2ae0d74b34566fa766cfcc1bb6d5b702c"
+        },
+        {
+          "path": "games/hollow-knight/index.html",
+          "size": 6820,
+          "sha256": "c5562f067ebf967ec1b7ef54de55d89a52a61fe374cb3f8aadb07a7f80bed95d"
+        },
+        {
+          "path": "games/hollow-knight/installed.json",
+          "size": 4834,
+          "sha256": "4ee9a9df3df60f6d02d64da90c27d6fd5851f4654a3dceb24cb880a30f0483a9"
+        },
+        {
+          "path": "games/hollow-knight/README.md",
+          "size": 52,
+          "sha256": "602afdb532640a3dced44f5ca0310d261dd41777c0ba2f8e6acd3ab338ad3d57"
+        },
+        {
+          "path": "games/hollow-knight/StreamingAssets/BuildMetadata.json",
+          "size": 140,
+          "sha256": "2998f4e997d2c9bde88a977dfef56b6dafd44e466a937176129f576fc0891447"
+        },
+        {
+          "path": "games/hollow-knight/TemplateData/favicon.ico",
+          "size": 13275,
+          "sha256": "03bc9b4583617dbe8d17c64ea51c7942c0e396011d6e0b820c247626b30e76ee"
+        },
+        {
+          "path": "games/hollow-knight/TemplateData/fullscreen-button.png",
+          "size": 175,
+          "sha256": "21221581673a54b8139d408d4a3f8d2b879e86827d4b6fc53b995ff7a99ee3e9"
+        },
+        {
+          "path": "games/hollow-knight/TemplateData/progress-bar-empty-dark.png",
+          "size": 96,
+          "sha256": "bbee7131afe8a3365906240d89184dc86234c119467f390bc4bc6802328fdb4d"
+        },
+        {
+          "path": "games/hollow-knight/TemplateData/progress-bar-empty-light.png",
+          "size": 109,
+          "sha256": "143696c060ad43d6c30f19ff5f49000927a139a2a1e4c9f45fafaa2b90d7d2be"
+        },
+        {
+          "path": "games/hollow-knight/TemplateData/progress-bar-full-dark.png",
+          "size": 74,
+          "sha256": "3306a6244dcb3926fca38a28e3ced589df8ff1beed955eb17c0bbf01c918bc62"
+        },
+        {
+          "path": "games/hollow-knight/TemplateData/progress-bar-full-light.png",
+          "size": 84,
+          "sha256": "12395ea785480c5cdf12fade6e6cbf49666d5bb1cef7240c113dbcba6bdc5c87"
+        },
+        {
+          "path": "games/hollow-knight/TemplateData/style.css",
+          "size": 1382,
+          "sha256": "4dccb311380db82ae2e4034da81ce766f4db672aecb31a3eacfae5e1b05a68de"
+        },
+        {
+          "path": "games/hollow-knight/TemplateData/unity-logo-dark.png",
+          "size": 1108,
+          "sha256": "4e105c5e3e467c0d20a83e445d18f55b966065bd1a1b05c4648733bf656ac43d"
+        },
+        {
+          "path": "games/hollow-knight/TemplateData/unity-logo-light.png",
+          "size": 1108,
+          "sha256": "4c5d8f2b641c51b9f85402aa951aee1b9d899a4dd50d1a511b08f07955fd722f"
+        },
+        {
+          "path": "games/hollow-knight/TemplateData/webgl-logo.png",
+          "size": 2031,
+          "sha256": "d8cb599074964a456d3804a23ad53c8c16b4e6ba74f3c226b5570354dc8285af"
+        },
+        {
+          "path": "games/pvz/index.html",
+          "size": 5180,
+          "sha256": "e1be7a0f16408180442d03c2a21d3c66f2bf41ae6568c30b90a400f57fa0fbac"
+        },
+        {
+          "path": "games/pvz/installed.json",
+          "size": 957,
+          "sha256": "8f9e8266674ba28ae2644343d0ce1aa667d060aa3370462e4642fb0045b43e8f"
+        },
+        {
+          "path": "games/pvz/main.pak.part1",
+          "size": 20866662,
+          "sha256": "f8402482af278677d4c67adfaf2665e6af6ac8e6b5f6bf10300c6ed8ff32cd83"
+        },
+        {
+          "path": "games/pvz/main.pak.part2",
+          "size": 20866662,
+          "sha256": "9d79930d27c51a0ad2546e24bce5f62962d3a33a2df255a305daef808a3e34d1"
+        },
+        {
+          "path": "games/pvz/main.pak.part3",
+          "size": 3697784,
+          "sha256": "f1dfd082d4f01b3454f5bebe97c348e4fd17352fe1f1a9972bd8aaf4ea9a9cb0"
+        },
+        {
+          "path": "games/pvz/properties/default.xml",
+          "size": 2532,
+          "sha256": "f671f15d82649483b643a91d57c9ec3428ae1f1fd91bdf0102c7feb7f900fa4a"
+        },
+        {
+          "path": "games/pvz/properties/Layout.xml",
+          "size": 574,
+          "sha256": "f0ca6ddb366b2ac84b9ba13eed8e680dcad4f0f26a4b00254aa8a6344dc857d7"
+        },
+        {
+          "path": "games/pvz/properties/partner.xml",
+          "size": 652,
+          "sha256": "58c9c3a1a1ffc5ffd60caac4258fc274948f4fca17206dfc40d5af9f9c5d2dbe"
+        },
+        {
+          "path": "games/pvz/properties/partner.xml.sig",
+          "size": 24,
+          "sha256": "ca5b57ce55e4c7dac8086656e7b63c41d56e1cc98a6208391f6fbfa800887537"
+        },
+        {
+          "path": "games/pvz/properties/partner_logo.jpg",
+          "size": 5499,
+          "sha256": "8bea233c40ddf74decf3ddd0a3d4cef8e1229ca3a756384e78d319aca0b63113"
+        },
+        {
+          "path": "games/pvz/pvz.js",
+          "size": 251547,
+          "sha256": "60556344453627aa28f416346b2144ec9fc4c2f33afe659b93692e61f814e292"
+        },
+        {
+          "path": "games/pvz/pvz.wasm",
+          "size": 5700657,
+          "sha256": "155a3f08e1aaed9cd0ce46cec8b9d6414cc5a60a0b36d896b332148c60a79d55"
+        },
+        {
+          "path": "games/terraria/_framework/blazor.boot.json",
+          "size": 18740,
+          "sha256": "38f9c618f83b6dbbf7116f94ec5a3dee305eb9cf37b2a233cfc41cbef1e63357"
+        },
+        {
+          "path": "games/terraria/_framework/CsvHelper.3nwd0yg8jo.dll",
+          "size": 78848,
+          "sha256": "815196f7abda2d27f1bc4cc7bf5916115fdf9a1a58a632353926048255c4cc15"
+        },
+        {
+          "path": "games/terraria/_framework/DepotDownloader.kwzsf4pptn.dll",
+          "size": 118784,
+          "sha256": "c473952ef7151b2b43a6ad53d41371299dda88bd38fc9fa33d2ce19a8caefcb0"
+        },
+        {
+          "path": "games/terraria/_framework/dotnet.js",
+          "size": 42868,
+          "sha256": "f594d91ad1195b2449ef9f9581a1ae1cbaa37849969cbb67e5c54bc9f40b9516"
+        },
+        {
+          "path": "games/terraria/_framework/dotnet.native.5ueb4eu8qt.js",
+          "size": 391215,
+          "sha256": "56caf0c18d2e5d4d85b4e66d7264d38066432e140922e505ae25ea8eea8563e3"
+        },
+        {
+          "path": "games/terraria/_framework/dotnet.native.6p12adq9gl.wasm",
+          "size": 100104513,
+          "sha256": "296e994e29a40c6c6d5175ad7cfc6af99aabdb972edf68186b90c51dfb5f8032"
+        },
+        {
+          "path": "games/terraria/_framework/dotnet.native.worker.ratb5i3t1q.mjs",
+          "size": 4943,
+          "sha256": "ed7924d3050bdf61efd8a84e6ee7488362630eedba3d68dbca9507f3865f6f78"
+        },
+        {
+          "path": "games/terraria/_framework/dotnet.runtime.5c6f0nk6pn.js",
+          "size": 232485,
+          "sha256": "dd1e43b9bc21001df8e72730feadbe566b280db3a84a7108776283686949cf6e"
+        },
+        {
+          "path": "games/terraria/_framework/DotNetZip.cn1r8e8enx.dll",
+          "size": 252928,
+          "sha256": "e8becf1277f9f2288a2c806524f47b2ad8bcb91bd7bbf800116145cbcf6e82d1"
+        },
+        {
+          "path": "games/terraria/_framework/FNA.zxr12ku1h7.dll",
+          "size": 1064960,
+          "sha256": "498aa72a2512ca63e4e33848346ade47b16d77f71630b6922007034695251a64"
+        },
+        {
+          "path": "games/terraria/_framework/icudt_CJK.tjcz0u77k5.dat",
+          "size": 956416,
+          "sha256": "4992ed42745cd09930a8769bd155153fb4f7b813d2798cf1cc39e9c4fa549c79"
+        },
+        {
+          "path": "games/terraria/_framework/icudt_EFIGS.tptq2av103.dat",
+          "size": 550832,
+          "sha256": "f1f22d7ad618f24434c30ea8c704cb893de85e50701caba66de3f6a51178c937"
+        },
+        {
+          "path": "games/terraria/_framework/icudt_no_CJK.lfu7j35m59.dat",
+          "size": 1107168,
+          "sha256": "2fbb15ecd1183f7eff42bd853c278fa39709a918135d1c061eec05e50fb435fb"
+        },
+        {
+          "path": "games/terraria/_framework/Microsoft.CSharp.477qod9r2z.dll",
+          "size": 228352,
+          "sha256": "f0627a0c497b8de35db55a43fa6c174f4a06b193fd7a9f37628c96fc3b0978b9"
+        },
+        {
+          "path": "games/terraria/_framework/Microsoft.Win32.Primitives.s2b3zn8pfv.dll",
+          "size": 5120,
+          "sha256": "2c26505e9e1ca87cf4f44ecb9b0e5caa2f0f141e70e3837ebad7644167cf5325"
+        },
+        {
+          "path": "games/terraria/_framework/Microsoft.Win32.Registry.95a3ud2ill.dll",
+          "size": 6144,
+          "sha256": "1d2885168f05dd704b09ca6446f77e6255c0fbbcadc3eaf81e10bc981c942f20"
+        },
+        {
+          "path": "games/terraria/_framework/Microsoft.Win32.SystemEvents.drmiff8ls9.dll",
+          "size": 23112,
+          "sha256": "47f1defb8f9a12fd9cf110b71818f5a30d56c9cc8932d3dbf95fe426afe3ab03"
+        },
+        {
+          "path": "games/terraria/_framework/MP3Sharp.fzcfomtlmr.dll",
+          "size": 160768,
+          "sha256": "7b2f0e1896fe075861fea0264b9c8aebc15333163a154db523daeeb7cc6c1625"
+        },
+        {
+          "path": "games/terraria/_framework/mscorlib.zihg2w7xdf.dll",
+          "size": 7680,
+          "sha256": "bb2e9c935f765ee83d2495fde9c92a5fb47cb231064833ac7f187cf26b58c9b8"
+        },
+        {
+          "path": "games/terraria/_framework/netstandard.53t0azuk6u.dll",
+          "size": 12800,
+          "sha256": "4129346dd3c4312111411c9c74dfdc0cbcb1e44e03b6c53dedc4b9f4a4c37bf9"
+        },
+        {
+          "path": "games/terraria/_framework/Newtonsoft.Json.Bson.2xy9hqeqy6.dll",
+          "size": 101592,
+          "sha256": "06d2ce29182cce974112a182d55a2caab59c6d8b47ec8e6f4585c730b9dbaed4"
+        },
+        {
+          "path": "games/terraria/_framework/Newtonsoft.Json.zgpdt8xax0.dll",
+          "size": 712464,
+          "sha256": "33afb6a2ab66d9495117febe53ec8cfcc59c318ad30add1447da345e824f4a20"
+        },
+        {
+          "path": "games/terraria/_framework/NVorbis.lx566n87nu.dll",
+          "size": 81408,
+          "sha256": "77da11fbe8fc43dac18b31d36cc9660be9b3d476dae0c5d0d6895e697eb293c6"
+        },
+        {
+          "path": "games/terraria/_framework/protobuf-net.Core.9cn3m4azxo.dll",
+          "size": 302080,
+          "sha256": "e95edb282905d7a03deb3c2e77073a7c01423b2fce4f6f512e46eae514377333"
+        },
+        {
+          "path": "games/terraria/_framework/protobuf-net.ripp589a7z.dll",
+          "size": 287232,
+          "sha256": "73a25049ce79dc6b6259f83c06bc7d32cb2e842f2fd78a26e900b25aa8f241b6"
+        },
+        {
+          "path": "games/terraria/_framework/QRCoder.4j53o3igzi.dll",
+          "size": 144384,
+          "sha256": "c0629701b58c24c117f2eb6255df2631ce60b37a5190a1d02fd54cc20fd47eb2"
+        },
+        {
+          "path": "games/terraria/_framework/SteamKit2.5p696cll57.dll",
+          "size": 6436352,
+          "sha256": "d76f87536d4932e28c886623e2cef7948611fd3b41b973bea0f6068f0a14a9bf"
+        },
+        {
+          "path": "games/terraria/_framework/Steamworks.NET.d7kco8hunl.dll",
+          "size": 375296,
+          "sha256": "b746d4583520b88f82682f8eebca284b9a4aa1c40bcba760362960aa1ba5a523"
+        },
+        {
+          "path": "games/terraria/_framework/System.Collections.Concurrent.77keru240q.dll",
+          "size": 31232,
+          "sha256": "3d4f93ea1c711b09c796a22b35ca8fc7ed3136bb96d4d048083c84850034c56e"
+        },
+        {
+          "path": "games/terraria/_framework/System.Collections.Immutable.tyd5fk0lcs.dll",
+          "size": 90112,
+          "sha256": "f5542005504b379b3041f3e9525630ba49b519af86400eca0ce5fc0fdb21c59a"
+        },
+        {
+          "path": "games/terraria/_framework/System.Collections.NonGeneric.n2cmv67loc.dll",
+          "size": 17408,
+          "sha256": "6112490fe95fddb3b58f0987f0afa051cb1ea06a8536e46fab9ea311e6c416e1"
+        },
+        {
+          "path": "games/terraria/_framework/System.Collections.Specialized.cj5nf4s906.dll",
+          "size": 12800,
+          "sha256": "3885768f717f2bd6d4deaea89a780d68fdae69bfb6340f7cb9f1ae421de6c24b"
+        },
+        {
+          "path": "games/terraria/_framework/System.Collections.y4sy5p2c5n.dll",
+          "size": 45056,
+          "sha256": "0ef4a29f303b8094c458990f2b42df2e2a45e96739720997447959df74b7c7eb"
+        },
+        {
+          "path": "games/terraria/_framework/System.ComponentModel.cznq51fcdk.dll",
+          "size": 5120,
+          "sha256": "e8b477b785c4499c1880bf84debcfbfd29d22abbc33eefa2e7e5cf93cd0eeb58"
+        },
+        {
+          "path": "games/terraria/_framework/System.ComponentModel.EventBasedAsync.h56vxs90mj.dll",
+          "size": 5120,
+          "sha256": "e57127680eef96423e462d88ea5833f48642de8c7c600738f2b709ac6b28cc17"
+        },
+        {
+          "path": "games/terraria/_framework/System.ComponentModel.Primitives.5fu8gslfun.dll",
+          "size": 14336,
+          "sha256": "015c865827821d981e96c0ac6528348e7e192fbe5083700e3cc3bec0ade1a9c2"
+        },
+        {
+          "path": "games/terraria/_framework/System.ComponentModel.TypeConverter.zpkuz4dyes.dll",
+          "size": 143360,
+          "sha256": "67a7677ea161dc712b0f29d75113e696828e486e4fed402b1b2f560782ce3946"
+        },
+        {
+          "path": "games/terraria/_framework/System.Console.94obmc87cg.dll",
+          "size": 22528,
+          "sha256": "27ebcb5cf97ce4aabc45ce6ff83c46b48f8abf005156cea3360c8959e58ec466"
+        },
+        {
+          "path": "games/terraria/_framework/System.Core.msjm544yyg.dll",
+          "size": 5632,
+          "sha256": "4a7dc23a08f7893a9ef79b72fbd213da3023adbcf1db3bc505502b051f24ae78"
+        },
+        {
+          "path": "games/terraria/_framework/System.Data.Common.atpoulwi2c.dll",
+          "size": 487424,
+          "sha256": "ae6a368b145db50b6397ff47e6a7d588132f6ab5f4630e6cf07a996faa541929"
+        },
+        {
+          "path": "games/terraria/_framework/System.Diagnostics.DiagnosticSource.att75q2nje.dll",
+          "size": 18432,
+          "sha256": "ae3f7b16522186637b3b6ee710044db73d57a9f9867a74d02a662bb08edb2d2b"
+        },
+        {
+          "path": "games/terraria/_framework/System.Diagnostics.Process.hmratj86to.dll",
+          "size": 7680,
+          "sha256": "591364e5c62df81a3ea2836f4c7ed63ef5ab084eea4ccf3af5a3da2c2791d214"
+        },
+        {
+          "path": "games/terraria/_framework/System.Diagnostics.TraceSource.uf4o4yfqov.dll",
+          "size": 20480,
+          "sha256": "7ae8d90551549dba2989f7c38590a57a02caacaa5a627a30af0609581e1ccf23"
+        },
+        {
+          "path": "games/terraria/_framework/System.Diagnostics.Tracing.86r1zarkcp.dll",
+          "size": 5120,
+          "sha256": "30a5efc63cd43bffc557d767dc73f42cee1c79b3d665ac8450f81419ab9f906a"
+        },
+        {
+          "path": "games/terraria/_framework/System.Drawing.Common.jz8dhnwxl9.dll",
+          "size": 143408,
+          "sha256": "bf1b13b69d3d7dcc1f6800ec478740d3c9dd3ed95c52a0daa87b7d91f4ef2a0c"
+        },
+        {
+          "path": "games/terraria/_framework/System.Drawing.k75ptddlp6.dll",
+          "size": 5120,
+          "sha256": "6078ac66f6e6a66ba486071b42a61e4d028db6585b443724beaa28eab50c7202"
+        },
+        {
+          "path": "games/terraria/_framework/System.Drawing.Primitives.bra7bkiujb.dll",
+          "size": 47104,
+          "sha256": "c972428c249db6e2aaa6be33a7d8df0d10de8abf622b562abbfeaa2d7de5f5df"
+        },
+        {
+          "path": "games/terraria/_framework/System.gjaswxgac3.dll",
+          "size": 5120,
+          "sha256": "a417115dafc56f05a37abf0b982f16614a48e73df8c767d01f4e4706fe04f5c1"
+        },
+        {
+          "path": "games/terraria/_framework/System.IO.Compression.cws62cxo3e.dll",
+          "size": 76288,
+          "sha256": "342676aaf0d55716e76c00d5f019d647258d57c74cf60704cb82c46bb7b4e0a7"
+        },
+        {
+          "path": "games/terraria/_framework/System.IO.FileSystem.DriveInfo.vi74au9701.dll",
+          "size": 7168,
+          "sha256": "e92eded6284484b1ef88819f818bc9895b4df4e1feb5065bddca9d128dea8996"
+        },
+        {
+          "path": "games/terraria/_framework/System.IO.Hashing.ycswjrw70w.dll",
+          "size": 7680,
+          "sha256": "9256735ead8c1b2e5007a628e1eca434da8384a8911ff61cbb08d8c56ab05ebb"
+        },
+        {
+          "path": "games/terraria/_framework/System.IO.IsolatedStorage.88f24y8x0d.dll",
+          "size": 5632,
+          "sha256": "98c5d4a2f45f07da4142a0326a4f7f9acf142b2ba211e550be0f6650239706d8"
+        },
+        {
+          "path": "games/terraria/_framework/System.Linq.98vlh7bp4q.dll",
+          "size": 55296,
+          "sha256": "59aed3293a83e043646f04371b055d9fe23e3266e49d99a82de37c5223c08b7a"
+        },
+        {
+          "path": "games/terraria/_framework/System.Linq.Expressions.l2dgm2md7w.dll",
+          "size": 440320,
+          "sha256": "2d64001a02fe10f86e9ea7f712331184b78736d0ba79a753e2297bed3078467d"
+        },
+        {
+          "path": "games/terraria/_framework/System.Linq.Parallel.wgyl7vt2ly.dll",
+          "size": 58880,
+          "sha256": "40cb24b05c862826b32b458ac1bf22716da66585f79ba4565e3e12552ff0e068"
+        },
+        {
+          "path": "games/terraria/_framework/System.Memory.yroyh960u7.dll",
+          "size": 19968,
+          "sha256": "12790f06131879cdec5e17060c57142b72bd7918cfa19c9081f33c89197c6994"
+        },
+        {
+          "path": "games/terraria/_framework/System.Net.Http.7xejhiabt5.dll",
+          "size": 153088,
+          "sha256": "4b6b955e8ff5407464c9e2282ad2eec2d5e8f2e84f3a6b0c1925ddbee398dff7"
+        },
+        {
+          "path": "games/terraria/_framework/System.Net.NameResolution.cumb15yn65.dll",
+          "size": 6144,
+          "sha256": "64fdd8890607803d0d009187588b54e1d3c40ff1379d3e921a08695d916cffe5"
+        },
+        {
+          "path": "games/terraria/_framework/System.Net.NetworkInformation.pzrv7wzjc3.dll",
+          "size": 5632,
+          "sha256": "8b89bb7a25cb10328dabb7be4ebfb926cd76505a904ad04870768a050b225682"
+        },
+        {
+          "path": "games/terraria/_framework/System.Net.Primitives.wnl5r931hd.dll",
+          "size": 30720,
+          "sha256": "ec2bd8823dadb60c26fcbf9890d531c2893e4737160d5b83ed2444e19f037351"
+        },
+        {
+          "path": "games/terraria/_framework/System.Net.Sockets.tdhad29kzj.dll",
+          "size": 9216,
+          "sha256": "817b9d585ee919ca3717bc9775d4b9ae41e5b2e3aec54d5b6dab32020fcbeff3"
+        },
+        {
+          "path": "games/terraria/_framework/System.Net.WebSockets.Client.0v5h62nljn.dll",
+          "size": 26112,
+          "sha256": "140aa05a7573f3028d9eb4fe9706cd6550a40cbcfe7c2034aaf89653b4b13b3f"
+        },
+        {
+          "path": "games/terraria/_framework/System.Net.WebSockets.czpvksdp8e.dll",
+          "size": 13824,
+          "sha256": "b8d636b7d840699ab43147bcbf9ea01107793e7b053aa93f228e2e4f7af6ccd1"
+        },
+        {
+          "path": "games/terraria/_framework/System.ObjectModel.f08n95ii3w.dll",
+          "size": 14848,
+          "sha256": "4f05ff616b1f9ad31b7255758cef464d092ef7c58850d1a74e5fc765ae5f9201"
+        },
+        {
+          "path": "games/terraria/_framework/System.Private.CoreLib.1kuik1zyqu.dll",
+          "size": 2336768,
+          "sha256": "cface180b288b1f5f86e0436ffd5407ed4e30dd61af149f86f26be7679fc62bc"
+        },
+        {
+          "path": "games/terraria/_framework/System.Private.Uri.a1nf5z1dnj.dll",
+          "size": 79360,
+          "sha256": "a2fc049e2777b0fdb2e32b706279b762a2faa5d8a02f8d336e085741236807ed"
+        },
+        {
+          "path": "games/terraria/_framework/System.Private.Xml.Linq.36e4pp1k05.dll",
+          "size": 44544,
+          "sha256": "bbedbdadae94729e2accf03ac07b57149da208b9a1311e30820f6007a424e77e"
+        },
+        {
+          "path": "games/terraria/_framework/System.Private.Xml.od6fvx07if.dll",
+          "size": 1310720,
+          "sha256": "f4cec957ddd16f5cb5c67763d9d3dc62fc5024f068d5933487084f314476a458"
+        },
+        {
+          "path": "games/terraria/_framework/System.Reflection.Emit.ILGeneration.uzhil9zyh4.dll",
+          "size": 5120,
+          "sha256": "662b942d70fb8290a306e6ecd5dae744a7ded0e984af729703e1745889c88ee4"
+        },
+        {
+          "path": "games/terraria/_framework/System.Reflection.Emit.Lightweight.y1oc8ir061.dll",
+          "size": 5120,
+          "sha256": "c64496c425c7b0a7311a7d532a43f4d3f4bd6b90fe2cb536705670bf2760e42e"
+        },
+        {
+          "path": "games/terraria/_framework/System.Reflection.Emit.mu9nde9tfa.dll",
+          "size": 14848,
+          "sha256": "9e86ee079ce8edc8340a0d1c9aa6b4de7007d5e76dde8ab099e5f81c04b3d6c9"
+        },
+        {
+          "path": "games/terraria/_framework/System.Reflection.Primitives.1ywxzaodqd.dll",
+          "size": 5120,
+          "sha256": "0950344cee9186566cf9ceb0b8aca28b11872dda4c5c39ddc8750541ee8907bd"
+        },
+        {
+          "path": "games/terraria/_framework/System.Resources.ResourceManager.k0n19fu6rg.dll",
+          "size": 5120,
+          "sha256": "c4cfeb50a952d0da17cc0f13949a7831ce67bfdebea516597b090ce62ac77e7e"
+        },
+        {
+          "path": "games/terraria/_framework/System.Runtime.5zfq2618qh.dll",
+          "size": 16384,
+          "sha256": "61fd2420f09f89a9792e1be968ca700af7fd160038b49c7da9d6d2196cb290bf"
+        },
+        {
+          "path": "games/terraria/_framework/System.Runtime.Extensions.922aiehf0h.dll",
+          "size": 5120,
+          "sha256": "f142f3c52ab5fbcf724deb9b3001439ca264351d85c1e6402b45d08be2aab5f7"
+        },
+        {
+          "path": "games/terraria/_framework/System.Runtime.InteropServices.JavaScript.c4ajrwafcr.dll",
+          "size": 59904,
+          "sha256": "046bf59f9f580ce8cfdd5037f8f505cf29699b106a6ba65ae1960fc014283036"
+        },
+        {
+          "path": "games/terraria/_framework/System.Runtime.InteropServices.kiy794v4su.dll",
+          "size": 9728,
+          "sha256": "7cd366f58cbc1cc215e476fce45d93df9da6a38745492382c1fbc6910d84480b"
+        },
+        {
+          "path": "games/terraria/_framework/System.Runtime.Numerics.ltk3xwrx3x.dll",
+          "size": 99840,
+          "sha256": "d74297532622edc3ade6b84f6090744d7cf46ee6794dbb1a3c10989b3b344302"
+        },
+        {
+          "path": "games/terraria/_framework/System.Runtime.Serialization.Formatters.erngn40z49.dll",
+          "size": 8192,
+          "sha256": "b65c01e3f76d56b7ea9089ae9bbd10b5a46da96f1f0f935ec9cdf43c4228a0dc"
+        },
+        {
+          "path": "games/terraria/_framework/System.Runtime.Serialization.Primitives.wp2qnba2lw.dll",
+          "size": 6144,
+          "sha256": "bccc5235b9af471ccc048b1aa81952bba46a1a479125afdad30578f333f50f11"
+        },
+        {
+          "path": "games/terraria/_framework/System.Security.AccessControl.ecwc9ya9sh.dll",
+          "size": 5632,
+          "sha256": "be7f5064244d2aaf5d33553a4bdf4764f352d947c4744093e4ded0fd142f0b9b"
+        },
+        {
+          "path": "games/terraria/_framework/System.Security.Claims.y2t7q6jjnn.dll",
+          "size": 13312,
+          "sha256": "fab09f7f404eeb8920eb2e885c622badb94f705f72e35ee847c52a3e6576148b"
+        },
+        {
+          "path": "games/terraria/_framework/System.Security.Cryptography.Csp.6wdlc8f4v9.dll",
+          "size": 5120,
+          "sha256": "6a2a8aeadc7249afd28ea030856395a7d27f50cb3387ed72a3d87685bd65d89f"
+        },
+        {
+          "path": "games/terraria/_framework/System.Security.Cryptography.ikvgvdkklk.dll",
+          "size": 44032,
+          "sha256": "d216a0c536dedb5525d1a5d397cc663939ddc0801eb20e63fe796042eddf06d7"
+        },
+        {
+          "path": "games/terraria/_framework/System.Security.Cryptography.Primitives.lz5afmigc6.dll",
+          "size": 5120,
+          "sha256": "2f1cb73651d2e0e7c2e732af10a405c921cab846fbceb918c2e1ff7fb9d9e346"
+        },
+        {
+          "path": "games/terraria/_framework/System.Security.Cryptography.X509Certificates.8e0wihs4np.dll",
+          "size": 5120,
+          "sha256": "00c062c47a805e80199bc0796b85f5d4702fcb8ef5076f06c02a4d0c36f22dcc"
+        },
+        {
+          "path": "games/terraria/_framework/System.Security.Permissions.zlrpq8fur5.dll",
+          "size": 92536,
+          "sha256": "0742fe18249c3f696eb6e4493e58e61e7f2fcfc52078784e45b1dadd3957761b"
+        },
+        {
+          "path": "games/terraria/_framework/System.Security.Principal.7ypn88lxgo.dll",
+          "size": 4608,
+          "sha256": "1f9bf57b0d12551e331635f56975ef571c508f6ff287c4bbdfb59e29a98d734e"
+        },
+        {
+          "path": "games/terraria/_framework/System.Security.Principal.Windows.lgmvwarjwb.dll",
+          "size": 9216,
+          "sha256": "757b968f7b0016fa44886c6b1babbd41d1177202e41d4a8944ebf9835e32a78f"
+        },
+        {
+          "path": "games/terraria/_framework/System.Text.Encoding.CodePages.f4p51cwf2m.dll",
+          "size": 699904,
+          "sha256": "91e000359e245cadf5f736262f51050ab444f48593e1d9d98fe33f0cf57a9707"
+        },
+        {
+          "path": "games/terraria/_framework/System.Text.Encoding.Extensions.m037ot4hwy.dll",
+          "size": 5120,
+          "sha256": "fac8488c6692da858f2b9ec96e3a1d74caf40cba0462a491bc00642a95520dae"
+        },
+        {
+          "path": "games/terraria/_framework/System.Text.RegularExpressions.tvx6amazwf.dll",
+          "size": 255488,
+          "sha256": "f74c6b479838e5fc90867c3b2c026e29de67ac163c5511ce5859916c3f57eee0"
+        },
+        {
+          "path": "games/terraria/_framework/System.Threading.3ssvqmtk6g.dll",
+          "size": 10240,
+          "sha256": "73e532b0434ce45b4eff187a0bc7bc5a73dc1217f43b96cdbe3b9000ed35294b"
+        },
+        {
+          "path": "games/terraria/_framework/System.Threading.Channels.eka96a30ml.dll",
+          "size": 21504,
+          "sha256": "befba1a14d2c534237769a7951f69b0a72ae215f860746e4db4ba1844f3c5382"
+        },
+        {
+          "path": "games/terraria/_framework/System.Threading.Overlapped.zusvlkavjx.dll",
+          "size": 5120,
+          "sha256": "db080d52bf3632e85941b8f8a91196def78c49cad203d88e1c5c782c70ec9e9a"
+        },
+        {
+          "path": "games/terraria/_framework/System.Threading.Tasks.Dataflow.ioh5d77moh.dll",
+          "size": 42496,
+          "sha256": "c281ba88482719992cab7d466d2a463e977e728c51dd580b460be20e5c38c970"
+        },
+        {
+          "path": "games/terraria/_framework/System.Threading.Thread.jj7jyil7jl.dll",
+          "size": 5120,
+          "sha256": "efa6fb5a53fb77822291849fe1b3f5d796352fab585ff59b70235570a49c8300"
+        },
+        {
+          "path": "games/terraria/_framework/System.Threading.ThreadPool.zu1mzoof7d.dll",
+          "size": 5120,
+          "sha256": "eb557a859ce66d9b1f49fb2171ff157c67dc66b3402ff6bff94f3cbd633ff1b6"
+        },
+        {
+          "path": "games/terraria/_framework/System.Web.HttpUtility.qst6a4t5ak.dll",
+          "size": 7680,
+          "sha256": "a6393ad5461767b8cd7da5d9e80f937c4898411d2566091248ad88d6b90e091e"
+        },
+        {
+          "path": "games/terraria/_framework/System.Windows.Extensions.jxvjfrz0ew.dll",
+          "size": 25976,
+          "sha256": "67132bd17de27d22081e7cb6dc0af37a7871c317db431211d3c825bfa629bcb1"
+        },
+        {
+          "path": "games/terraria/_framework/System.Xml.Linq.du5ff8lic8.dll",
+          "size": 4608,
+          "sha256": "552a8978995db1e9325454a48630d50502ee11d40370686dc97aad05ac6230d3"
+        },
+        {
+          "path": "games/terraria/_framework/System.Xml.ReaderWriter.0tbmg2y0jx.dll",
+          "size": 5632,
+          "sha256": "bca21990a60d1f1e9da8436df9856a3562e99c0e783b657ceae8865e45b37665"
+        },
+        {
+          "path": "games/terraria/_framework/System.Xml.XDocument.htc7u8fv08.dll",
+          "size": 5120,
+          "sha256": "5b1559d83475384eb601326977b27117c0bbb9443c60c91f26c243074109bdd3"
+        },
+        {
+          "path": "games/terraria/_framework/terraria.htgijktbe2.dll",
+          "size": 20298240,
+          "sha256": "a578c0417b80254c41be1a1660aba92b39a92b09f3c9fc023296bdb1f4f6dec0"
+        },
+        {
+          "path": "games/terraria/AndyBold.ttf",
+          "size": 63396,
+          "sha256": "8407a2a6acce2eec636ddb5ad57db52b858bae47aa4a258fc9da02caeb8fe5da"
+        },
+        {
+          "path": "games/terraria/app.ico",
+          "size": 132620,
+          "sha256": "7b7fe5874cbc961295feba4d1e24800e016401be18e79c8536bd2a379346e767"
+        },
+        {
+          "path": "games/terraria/assets/index.css",
+          "size": 1674,
+          "sha256": "dc0029fef1c0c475cad25c8193c9087715859c5d7c568064209759e5145d7fe9"
+        },
+        {
+          "path": "games/terraria/assets/index.js",
+          "size": 217988,
+          "sha256": "daf67b378d1eb3198ceb4fc009e2195b8b03f0220627bdc3dcfba76dea3dde6e"
+        },
+        {
+          "path": "games/terraria/backdrop.png",
+          "size": 297319,
+          "sha256": "cd769c7834c4f31dd5cebf15df200a59557366c72563d1ba87245420969e3caf"
+        },
+        {
+          "path": "games/terraria/index.html",
+          "size": 688,
+          "sha256": "ac3b7ee204cf017f450a2655b8d907cbc17789c9286b9fb0ecbe86e77c6f437e"
+        },
+        {
+          "path": "games/terraria/installed.json",
+          "size": 11399,
+          "sha256": "4fda0b67160136cd6a7005d0ec6a60c185e5aba22e62175d397f54877d01772a"
+        },
+        {
+          "path": "games/terraria/logo.png",
+          "size": 96381,
+          "sha256": "3c1fed2010bea5f59efed2ad3c37b0f7782291bd8ad7b87c45de99215ac8f39b"
+        },
+        {
+          "path": "games/terraria/MILESTONE",
+          "size": 40,
+          "sha256": "8a33ccb3ae2393b03387a7c3f50639be2f8dc75324dab33622df9ba58e077624"
+        },
+        {
+          "path": "games/terraria/resources.json",
+          "size": 236,
+          "sha256": "4201d4de2dbd797719369f69fbb1b7642ad6473f2b532b7792fd4f21f8eff305"
+        },
+        {
+          "path": "games/terraria/sw.js",
+          "size": 2415,
+          "sha256": "39c2985e067a069360b95f4e1ae73a6f740a6dd3809a2e4ad3dbd782c9ae8178"
+        },
+        {
+          "path": "web/covers/20-minutes.jpg",
+          "size": 42227,
+          "sha256": "c9306fc95d676ca640d59134479965543f05034a6ccd901046bf4ff14ba5a93b"
+        },
+        {
+          "path": "web/covers/balatro.jpg",
+          "size": 70733,
+          "sha256": "4c099ffabeed7c44697f225ee3d3a695eafb9f52b27fe4b4e6397c81c9f03e8b"
+        },
+        {
+          "path": "web/covers/buckshot-roulette.jpg",
+          "size": 71789,
+          "sha256": "be9e53d580270be36dfbaa01612e1781f54d8e1efe9ec0bf4eba4ea27d1df9af"
+        },
+        {
+          "path": "web/covers/celeste.jpg",
+          "size": 66556,
+          "sha256": "4106add10c3b02c1131ab1512221a255affbcf6c585be0f2629a4b32e72509d0"
+        },
+        {
+          "path": "web/covers/cloverpit.jpg",
+          "size": 48046,
+          "sha256": "4bad884dc02ef4fbfbbc1fc4caafbed5a0c3932fa7ee00e9c2f53711184a2691"
+        },
+        {
+          "path": "web/covers/hollow-knight.jpg",
+          "size": 46633,
+          "sha256": "00baa017662ad3873b6c92e0fbb7f8d46c952898eedeeba24ebef6605458efd4"
+        },
+        {
+          "path": "web/covers/pvz.jpg",
+          "size": 91310,
+          "sha256": "742d978b0ddd56a9e9cb727647afca83237fd610bd3f3b0f8c031ac9e445dbe8"
+        },
+        {
+          "path": "web/covers/terraria.jpg",
+          "size": 70134,
+          "sha256": "479e05949954b697ef817508f68e83eaa026cd9b2ae9f645da47b0f25d2d3e4c"
+        }
+      ],
+      "url": "https://github.com/WangLei1Q84/NAS-Game-Library/releases/download/v2.0.0/game-runtime.tar.gz"
+    },
+    {
+      "name": "celeste-resources.tar.gz",
+      "size": 892352050,
+      "sha256": "feea888a21814cbc0d922c1ac378a1cc4fcec397c0ba11f3a447a367af08e2e3",
+      "extract": false,
+      "files": [
+        {
+          "path": "games/celeste/resources.tar.gz",
+          "size": 892352050,
+          "sha256": "feea888a21814cbc0d922c1ac378a1cc4fcec397c0ba11f3a447a367af08e2e3"
+        }
+      ],
+      "url": "https://github.com/WangLei1Q84/NAS-Game-Library/releases/download/v2.0.0/celeste-resources.tar.gz"
+    },
+    {
+      "name": "terraria-resources.tar.gz",
+      "size": 535395355,
+      "sha256": "6d6bdb783c271a338307ed1a64af6f797abdcab208bcb61aebc04ebbaa1aa4d7",
+      "extract": false,
+      "files": [
+        {
+          "path": "games/terraria/resources.tar.gz",
+          "size": 535395355,
+          "sha256": "6d6bdb783c271a338307ed1a64af6f797abdcab208bcb61aebc04ebbaa1aa4d7"
+        }
+      ],
+      "url": "https://github.com/WangLei1Q84/NAS-Game-Library/releases/download/v2.0.0/terraria-resources.tar.gz"
+    }
+  ]
+}

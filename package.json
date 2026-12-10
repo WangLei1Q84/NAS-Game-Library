@@ -1,0 +1,15 @@
+{
+  "name": "nas-game-library",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Eight browser games with independent NAS saves",
+  "scripts": {
+    "start": "node server.mjs",
+    "test": "node --test test/*.test.mjs",
+    "prepare-resources": "node scripts/prepare-docker-resources.mjs",
+    "check-resources": "node scripts/prepare-docker-resources.mjs --check",
+    "install-games": "python scripts/install-games.py"
+  },
+  "engines": { "node": ">=22" }
+}
