@@ -29,7 +29,7 @@ def main():
     parser.add_argument('output', type=Path)
     parser.add_argument('--github-assets', action='store_true')
     parser.add_argument('--repository', help='GitHub owner/repository for resource URLs')
-    parser.add_argument('--tag', default='v2.0.0')
+    parser.add_argument('--tag', default='v2.0.1')
     args = parser.parse_args()
     if args.github_assets:
         if not args.repository:

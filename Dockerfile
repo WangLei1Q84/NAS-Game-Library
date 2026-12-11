@@ -7,7 +7,7 @@ FROM oven/bun:1.3.14-slim
 
 LABEL org.opencontainers.image.title="NAS Game Library" \
       org.opencontainers.image.source="https://github.com/WangLei1Q84/NAS-Game-Library" \
-      org.opencontainers.image.version="2.0.0"
+      org.opencontainers.image.version="2.0.1"
 
 WORKDIR /app
 COPY --from=resources --chown=bun:bun /app/games/ ./games/

@@ -1,6 +1,6 @@
 services:
   balatro:
-    image: nas-game-library:2.0.0
+    image: nas-game-library:2.0.1
     build:
       context: .
       dockerfile: Dockerfile

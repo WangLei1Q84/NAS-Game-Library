@@ -27,3 +27,7 @@
 本地托管适配包括移除 CDN base、调整资源路径、移除 Celeste 外部统计脚本、停用 Terraria 原站根作用域 Service Worker、导出 Unity 文件系统供存档同步使用。保留游戏与运行时的作者署名。
 
 恶魔轮盘的中文后备字体使用 [Noto Sans CJK SC Regular](https://github.com/notofonts/noto-cjk/tree/main/Sans/OTF/SimplifiedChinese)，遵循 SIL Open Font License 1.1；完整许可位于 `assets/fonts/NotoSansCJK-LICENSE.txt`。启动适配为原字体补充缺失字形，保留原游戏翻译和语言设置。
+
+《黎明前20分钟》修复使用移植包内原有的 Noto Sans SC 字体重建中文字形图集，优先使用中文字库，恢复升级图标与翻译键引用，并补充少量中文提示。游戏内容与字体的版权归属不变。
+
+泰拉瑞亚的沙漠化阶段修复回补自 MercuryWorkshop/terraria-wasm 的提交 [ad8c65e](https://github.com/MercuryWorkshop/terraria-wasm/commit/ad8c65eacdae58c44efb66a99d2985c78fbc5dcc)（fix desertification）。

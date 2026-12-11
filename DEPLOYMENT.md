@@ -14,7 +14,7 @@ docker compose up -d --build
 
 本机访问 `http://localhost:8088/`。其他设备访问 `http://服务器地址:8088/`。蔚蓝、泰拉瑞亚、恶魔轮盘需使用 HTTPS 或本机 localhost；反向代理配置见 README。
 
-从 Git 克隆时，Docker 构建阶段会从本仓库 v2.0.0 Release 下载三份资源并校验 SHA-256。无需在宿主机安装 Node、Python 或手动寻找原版文件。首次构建需要能访问 Docker Hub、GitHub 及其 Release 下载服务，并预留约 15 GB 磁盘空间。完整本地项目已有 `assets/`、`games/`、`web/covers/` 时，直接校验并使用本地文件。
+从 Git 克隆时，Docker 构建阶段会根据 `resources.lock.json` 下载 v2.0.0 的三份基础资源，以及 v2.0.1 的 `gameplay-fixes.tar.gz`，依次解包并校验 SHA-256。无需在宿主机安装 Node、Python 或手动寻找原版文件。首次构建需要能访问 Docker Hub、GitHub 及其 Release 下载服务，并预留约 15 GB 磁盘空间。完整本地项目已有 `assets/`、`games/`、`web/covers/` 时，直接校验并使用本地文件。
 
 ## 存档持久化
 
@@ -44,12 +44,13 @@ docker compose cp balatro:/data/saves ./saves-backup
 
 ## 资源离线准备
 
-从同一 Release 下载 `game-runtime.tar.gz`、`celeste-resources.tar.gz`、`terraria-resources.tar.gz` 和 `SHA256SUMS`，校验后按以下位置整理：
+从 v2.0.0 Release 下载 `game-runtime.tar.gz`、`celeste-resources.tar.gz`、`terraria-resources.tar.gz`，再从 v2.0.1 下载 `gameplay-fixes.tar.gz` 与 `SHA256SUMS`。校验后按以下顺序整理：
 
 ```text
 解压 game-runtime.tar.gz 到项目根目录
 celeste-resources.tar.gz  → games/celeste/resources.tar.gz
 terraria-resources.tar.gz → games/terraria/resources.tar.gz
+最后解压 gameplay-fixes.tar.gz 到项目根目录，覆盖修复文件
 ```
 
 此时 Docker 构建不再下载游戏资源；基础镜像 `oven/bun:1.3.14-slim` 仍需在 Docker 本地存在或可联网拉取。若需要完全离线运行，可在已完成构建的机器上使用 `docker save` 导出镜像，再到目标机器 `docker load` 后执行 `docker compose up -d --no-build`。

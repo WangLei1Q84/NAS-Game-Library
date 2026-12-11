@@ -1,0 +1,5 @@
+# Optional maintenance dependencies for patch-20minutes.py; Docker does not use them.
+UnityPy==1.25.4
+numpy==2.5.5
+scipy==1.18.1
+freetype-py==2.5.1

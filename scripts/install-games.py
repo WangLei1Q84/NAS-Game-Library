@@ -62,6 +62,22 @@ def prepare(game, destination):
         text = re.sub(r'<script\b[^>]*src="https://a\.r58playz\.dev/[^>]*></script>', '', text)
         if game['engine'] == 'unity':
             text = re.sub(r'(\.then\(\(unityInstance\)\s*=>\s*\{)(?!\s*window\.NAS_UNITY)', r'\1 window.NAS_UNITY = unityInstance;', text)
+        if game['id'] == '20-minutes' and page.name == 'index.html':
+            if '/src/20minutes-loader.js' not in text:
+                text = text.replace('</head>', '    <script src="/src/20minutes-loader.js"></script>\n  </head>')
+                start = text.index('    async function mergeFiles(')
+                end = text.index('    function getParts(', start)
+                text = text[:start] + '''    async function mergeFiles(parts, key) {
+      return NAS20.merge(parts, key, fetchWithProgress);
+    }
+
+''' + text[end:]
+            text = text.replace('<html lang="en-us">', '<html lang="zh-CN">')
+            text = text.replace('const response = await fetch(url);\n      const reader', "const response = await fetch(url);\n      if (!response.ok) throw new Error('无法加载游戏资源：' + url);\n      const reader")
+            text = re.sub(r"let mbTotal = '[\d.]+';", "let mbTotal = '57.32';", text)
+            text = text.replace('LOADING...', '正在加载…')
+            if '游戏启动失败：' not in text:
+                text = text.replace('    })();', "    })().catch(error => { console.error(error); loadingText.textContent = '游戏启动失败：' + error.message; });")
         if game['id'] == 'cloverpit' and page.name == 'index.html' and 'function showLaunchError' not in text:
             # The pinned upstream entry never invokes its loader and leaves an opaque loading overlay.
             text = text.replace('var loadingText = document.querySelector("#loading-text");', '''var loadingText = document.querySelector("#loading-text");
@@ -109,6 +125,14 @@ def prepare(game, destination):
         text = file.read_text(encoding='utf-8')
         # The server supplies isolation headers. Avoid the upstream root-scope SW.
         text = text.replace('navigator.serviceWorker.register("/sw.js",{scope:"/"})', 'Promise.resolve({active:true})')
+        # Backport upstream ad8c65e ("fix desertification"), absent from the 1.0
+        # Release: world generation can exceed Mono's thread-suspension limit.
+        text = text.replace('withConfig({pthreadPoolInitialSize:16}).create()',
+                            'withConfig({pthreadPoolInitialSize:16}).withEnvironmentVariable("MONO_SLEEP_ABORT_LIMIT","99999").create()')
+        # Keyboard Lock is unavailable inside the game iframe; ordinary input
+        # still works. Handle its promise rejection instead of logging an error.
+        text = re.sub(r'navigator\.keyboard\.lock\(\)(?!\.catch)',
+                      'navigator.keyboard.lock().catch(()=>{})', text)
         for asset in ['app.ico', 'backdrop.png', 'AndyBold.ttf']:
             text = re.sub(r'(?<!/games/terraria)/' + re.escape(asset), '/games/terraria/' + asset, text)
         file.write_text(text, encoding='utf-8')

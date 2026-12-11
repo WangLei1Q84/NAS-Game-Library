@@ -1,6 +1,9 @@
 import { ensureFnaResources } from './fna-resources.js';
 const context = window.NAS_CONTEXT;
 const storage = window.NASStorage;
+// FNA launchers replace window.fetch for game networking. Save requests must
+// continue going directly to this server after the launcher takes over.
+const serverFetch = window.fetch.bind(window);
 storage.install(context);
 const endpoint = `/api/games/${context.game}/saves/${context.slot}`;
 let slot, lastData, syncing, conflict = false, timer, dirty = false, booted = false, changedDuringSync = false;
@@ -9,7 +12,7 @@ let journal = Promise.resolve();
 const journalWrite = value => { journal = journal.catch(() => {}).then(() => storage.pending(value)); return journal; };
 const send = (state, extra = {}) => parent.postMessage({ type: 'nas-save', game: context.game, slot: context.slot, state, ...extra }, location.origin);
 const api = async (url, method = 'GET', data) => {
-  const response = await fetch(url, { method, cache: 'no-store', headers: { 'Content-Type': 'application/json' }, body: data === undefined ? undefined : JSON.stringify(data) });
+  const response = await serverFetch(url, { method, cache: 'no-store', headers: { 'Content-Type': 'application/json' }, body: data === undefined ? undefined : JSON.stringify(data) });
   const value = await response.json();
   if (!response.ok) { const error = new Error(value.error); error.status = response.status; throw error; }
   return value;
@@ -129,7 +132,7 @@ async function boot() {
     lastData = JSON.stringify(slot.save.data);
     if (context.engine === 'fna') await ensureFnaResources(context);
     const raw = new URL(location.href); raw.searchParams.set('__raw', '1');
-    const response = await fetch(raw);
+    const response = await serverFetch(raw);
     if (!response.ok) throw new Error('游戏资源未安装完整');
     const html = await response.text();
     // Restore is complete before any engine script can access browser storage.

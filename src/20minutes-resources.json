@@ -1,0 +1,25 @@
+{
+  "version": "fonts-zh-bca842e5e27e",
+  "files": [
+    {
+      "path": "Build/20minutes.data.part1",
+      "size": 20866662,
+      "sha256": "4149d583d52ee5deff558b732a001590b59691c1b94dad9e05f207a9ab9ec692"
+    },
+    {
+      "path": "Build/20minutes.data.part2",
+      "size": 12505257,
+      "sha256": "3deee41d6a4054cad4b684f6a96f2a7f5d1518f90ecc53986efdbd8ad862b070"
+    },
+    {
+      "path": "Build/20minutes.wasm.part1",
+      "size": 20866662,
+      "sha256": "b9e754df934da14ffa5064434a16493024ce9cdd3bc58d98d116b6d2f5e9e844"
+    },
+    {
+      "path": "Build/20minutes.wasm.part2",
+      "size": 5864515,
+      "sha256": "60796d6b962ab3ed5c2cd6f5d35f57a037f49f7f45c507abf21c9b11206aedad"
+    }
+  ]
+}

@@ -16,7 +16,11 @@ docker compose up -d --build
 
 本机打开 <http://localhost:8088/>。其他设备通过服务器的 HTTPS 地址访问，可使用全部游戏。默认端口 **8088**，默认存档使用 Docker 命名卷，重建容器继续保留。
 
-完整游戏资源放在本仓库 [v2.0.0 Release](https://github.com/WangLei1Q84/NAS-Game-Library/releases/tag/v2.0.0)，构建时自动下载并校验；不依赖项目外的文件或既有私有镜像。首次构建需联网下载约 3 GB 资源。已有完整资源的本地副本直接使用现有文件。详细部署、NAS 目录挂载和离线使用见 [DEPLOYMENT.md](DEPLOYMENT.md)。
+游戏基础资源放在本仓库 [v2.0.0 Release](https://github.com/WangLei1Q84/NAS-Game-Library/releases/tag/v2.0.0)，修复资源放在 [v2.0.1 Release](https://github.com/WangLei1Q84/NAS-Game-Library/releases/tag/v2.0.1)。构建时按 `resources.lock.json` 自动下载并校验；不依赖项目外的文件或既有私有镜像。首次构建需联网下载约 3 GB 资源。已有完整资源的本地副本直接使用现有文件。详细部署、NAS 目录挂载和离线使用见 [DEPLOYMENT.md](DEPLOYMENT.md)。
+
+2.0.1 补齐《黎明前20分钟》的中文字形、升级图标和本地化引用，调整说明字号与升级名称文本框，并隔离旧浏览器缓存。未解锁的角色、武器仍正常显示锁头；原作标志与作者署名保留。部分上游没有详细翻译的升级沿用中文通用说明。
+
+泰拉瑞亚回补上游的沙漠化阶段线程等待修复，并让服务器存档请求始终直接访问本站，避免被游戏网络代理接管。新建世界时保持页面打开，生成耗时取决于浏览器和设备。
 
 ## 游戏与存档
 
@@ -41,7 +45,7 @@ docker compose up -d --build
 docker compose up -d --build
 ```
 
-默认端口 **8088**，访问 `http://NAS地址:8088/`。复制 `.env.example` 为 `.env` 后通过 `WEB_PORT` 更换端口。镜像名 `nas-game-library:2.0.0`，容器内部端口 3000。
+默认端口 **8088**，访问 `http://NAS地址:8088/`。复制 `.env.example` 为 `.env` 后通过 `WEB_PORT` 更换端口。镜像名 `nas-game-library:2.0.1`，容器内部端口 3000。
 
 Compose 保留原服务名 `balatro` 与卷名 `save-data`。从旧版升级时，在原部署目录运行，保留原 Compose 项目名、`.env` 和存档挂载。使用目录挂载的部署继续使用原路径：
 
@@ -54,7 +58,7 @@ docker compose -f docker-compose.yml -f docker-compose.bind.yml up -d --build
 如果已有打包镜像：
 
 ```sh
-docker load -i nas-game-library-2.0.0-image.tar
+docker load -i nas-game-library-2.0.1-image.tar
 docker compose up -d --no-build
 ```
 
@@ -157,7 +161,9 @@ python scripts/package-release.py dist/nas-game-library-complete.tar.gz
 生成 Release 资源和校验清单：
 
 ```sh
-python scripts/package-release.py dist --github-assets --repository WangLei1Q84/NAS-Game-Library --tag v2.0.0
+python scripts/package-release.py dist --github-assets --repository WangLei1Q84/NAS-Game-Library --tag v2.0.1
 ```
 
 修改资源后应使用新的 Release 标签并提交新的 `resources.lock.json`。原始安装包和 `.local/` 不是部署必需文件。
+
+《黎明前20分钟》资源修复的维护方法见 [scripts/20minutes-maintenance.md](scripts/20minutes-maintenance.md)。普通 Docker 部署直接使用修复包，无需安装这些维护依赖。

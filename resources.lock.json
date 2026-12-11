@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "release": "v2.0.0",
+  "release": "v2.0.1",
   "packages": [
     {
       "name": "game-runtime.tar.gz",
@@ -864,16 +864,6 @@
           "sha256": "f4f4345a8380eb84a2cd7dd8a7e9b5bdcdc0943b0d3a25175979caec897f25bb"
         },
         {
-          "path": "games/20-minutes/Build/20minutes.data.part1",
-          "size": 20866662,
-          "sha256": "57fde17994491c05b1687dbac2ff24707c15f78d2e8a61ffb530c64ccc7c42b2"
-        },
-        {
-          "path": "games/20-minutes/Build/20minutes.data.part2",
-          "size": 10052265,
-          "sha256": "8585984f11827c95060d24dc8143a7b1a144997c1c4f856641bd370a81b12825"
-        },
-        {
           "path": "games/20-minutes/Build/20minutes.framework.js",
           "size": 544226,
           "sha256": "37d2bc5bb7abb8e2a5c4325ee5c9ed3e6d71a796b370a5f2843bf08b3e9b160e"
@@ -892,16 +882,6 @@
           "path": "games/20-minutes/Build/20minutes.wasm.part2",
           "size": 5864515,
           "sha256": "60796d6b962ab3ed5c2cd6f5d35f57a037f49f7f45c507abf21c9b11206aedad"
-        },
-        {
-          "path": "games/20-minutes/index.html",
-          "size": 6048,
-          "sha256": "820fdb17d599e665830d46c1d5f5de996ff9b3a041e0ebcd56e6574566d8751e"
-        },
-        {
-          "path": "games/20-minutes/installed.json",
-          "size": 1609,
-          "sha256": "0f8842f65ab6b6267b795aa28e5df96e3bafd6216e4703fcc1ea97e504ebaa0a"
         },
         {
           "path": "games/20-minutes/TemplateData/favicon.ico",
@@ -3349,11 +3329,6 @@
           "sha256": "dc0029fef1c0c475cad25c8193c9087715859c5d7c568064209759e5145d7fe9"
         },
         {
-          "path": "games/terraria/assets/index.js",
-          "size": 217988,
-          "sha256": "daf67b378d1eb3198ceb4fc009e2195b8b03f0220627bdc3dcfba76dea3dde6e"
-        },
-        {
           "path": "games/terraria/backdrop.png",
           "size": 297319,
           "sha256": "cd769c7834c4f31dd5cebf15df200a59557366c72563d1ba87245420969e3caf"
@@ -3362,11 +3337,6 @@
           "path": "games/terraria/index.html",
           "size": 688,
           "sha256": "ac3b7ee204cf017f450a2655b8d907cbc17789c9286b9fb0ecbe86e77c6f437e"
-        },
-        {
-          "path": "games/terraria/installed.json",
-          "size": 11399,
-          "sha256": "4fda0b67160136cd6a7005d0ec6a60c185e5aba22e62175d397f54877d01772a"
         },
         {
           "path": "games/terraria/logo.png",
@@ -3458,6 +3428,45 @@
         }
       ],
       "url": "https://github.com/WangLei1Q84/NAS-Game-Library/releases/download/v2.0.0/terraria-resources.tar.gz"
+    },
+    {
+      "name": "gameplay-fixes.tar.gz",
+      "size": 25254639,
+      "sha256": "c085506ffddf743b9f6195b060eaa7f101d7f803c40d3b0224e6f9a0e4cefe53",
+      "extract": true,
+      "files": [
+        {
+          "path": "games/20-minutes/index.html",
+          "size": 5810,
+          "sha256": "f896c954c82ba904e822a216d5308bd9d96f192c436d6e2053c16c95e6a1ee0b"
+        },
+        {
+          "path": "games/20-minutes/Build/20minutes.data.part1",
+          "size": 20866662,
+          "sha256": "4149d583d52ee5deff558b732a001590b59691c1b94dad9e05f207a9ab9ec692"
+        },
+        {
+          "path": "games/20-minutes/Build/20minutes.data.part2",
+          "size": 12505257,
+          "sha256": "3deee41d6a4054cad4b684f6a96f2a7f5d1518f90ecc53986efdbd8ad862b070"
+        },
+        {
+          "path": "games/20-minutes/installed.json",
+          "size": 1637,
+          "sha256": "43592a0146cff36ddb81ea78a9c4ffa5ee26e2c498c118cd5ced6670cfad88b2"
+        },
+        {
+          "path": "games/terraria/assets/index.js",
+          "size": 218074,
+          "sha256": "bc392b57647d91ffe198870722858cc3ee266e312a94f8d3ceeb1347072dbea0"
+        },
+        {
+          "path": "games/terraria/installed.json",
+          "size": 11427,
+          "sha256": "dbb2d973b2d561f8fea8b9af5b70cee512bd58e36e9274d7cadc6bb21dbd5712"
+        }
+      ],
+      "url": "https://github.com/WangLei1Q84/NAS-Game-Library/releases/download/v2.0.1/gameplay-fixes.tar.gz"
     }
   ]
 }
